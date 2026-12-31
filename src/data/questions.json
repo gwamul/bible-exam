@@ -1,0 +1,4752 @@
+[
+  {
+    "id": "q001",
+    "origin": "modified",
+    "originalQuestionNo": 1,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "히브리서 11:3",
+    "question": "히브리서 11장 3절에서 모든 세계가 지어진 수단으로 밝히고 있는 것은 무엇인가요?",
+    "choices": [
+      "보이는 물질",
+      "하나님의 말씀",
+      "천사들의 손길",
+      "자연의 법칙"
+    ],
+    "answerIndex": 1,
+    "explanation": "히브리서 11:3 — '믿음으로 모든 세계가 하나님의 말씀으로 지어진 줄을 우리가 아나니'"
+  },
+  {
+    "id": "q002",
+    "origin": "modified",
+    "originalQuestionNo": 3,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "히브리서 11:1, 디모데후서 3:16",
+    "question": "히브리서 11장 1절의 '증거'와 헬라어 어원(엘레그코스)이 같은 단어로 디모데후서 3장 16절에 쓰인 표현은 무엇인가요?",
+    "choices": [
+      "교훈",
+      "책망",
+      "바르게 함",
+      "의로 교육함"
+    ],
+    "answerIndex": 1,
+    "explanation": "히브리서 11:1의 '증거'는 디모데후서 3:16의 '책망'과 동일한 헬라어 어원(엘레그코스)입니다."
+  },
+  {
+    "id": "q003",
+    "origin": "modified",
+    "originalQuestionNo": 4,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "히브리서 11:1",
+    "question": "히브리서 11장 1절이 정의하는 '믿음'을 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "보이는 것의 실상 · 들리는 것의 증거",
+      "바라는 것들의 실상 · 보이지 않는 것들의 증거",
+      "선진들의 교훈 · 순종하는 삶의 열매",
+      "마음의 확신 · 세상의 지혜의 증거"
+    ],
+    "answerIndex": 1,
+    "explanation": "히브리서 11:1 — '믿음은 바라는 것들의 실상이요 보이지 않는 것들의 증거니' (원본 4번 복수정답을 4지 단일정답으로 재구성)"
+  },
+  {
+    "id": "q004",
+    "origin": "modified",
+    "originalQuestionNo": 5,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "히브리서 11:3",
+    "question": "모든 세계가 하나님의 말씀으로 창조되었다는 사실을 성도가 알게 되는 근거는 무엇인가요?",
+    "choices": [
+      "인간의 지혜",
+      "믿음",
+      "눈에 보이는 감각",
+      "역사적 기록"
+    ],
+    "answerIndex": 1,
+    "explanation": "히브리서 11:3 — '믿음으로 모든 세계가 하나님의 말씀으로 지어진 줄을 우리가 아나니'"
+  },
+  {
+    "id": "q005",
+    "origin": "modified",
+    "originalQuestionNo": 2,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "로마서 10:17",
+    "question": "로마서 10장 17절에 따르면 그리스도의 말씀을 들을 때 우리 안에 생기는 것은 무엇인가요?",
+    "choices": [
+      "믿음",
+      "소망",
+      "겸손",
+      "절제"
+    ],
+    "answerIndex": 0,
+    "explanation": "로마서 10:17 — '그러므로 믿음은 들음에서 나며 들음은 그리스도의 말씀으로 말미암았느니라'"
+  },
+  {
+    "id": "q006",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "01과 성경적 세계관",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "로마서 10:17",
+    "question": "로마서 10장 17절에서 '믿음은 들음에서 나며 들음은 무엇으로 말미암았다'고 기록되어 있나요?",
+    "choices": [
+      "선지자의 예언",
+      "그리스도의 말씀",
+      "성도의 간증",
+      "율법의 교훈"
+    ],
+    "answerIndex": 1,
+    "explanation": "로마서 10:17 — '그러므로 믿음은 들음에서 나며 들음은 그리스도의 말씀으로 말미암았느니라'"
+  },
+  {
+    "id": "q007",
+    "origin": "modified",
+    "originalQuestionNo": 6,
+    "category": "1~44과",
+    "unit": "02과 하나님의 창조와 비전",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "시편 24:1-2",
+    "question": "다윗이 시편 24편을 찬양했던 역사적 배경으로 옳은 것은 무엇인가요?",
+    "choices": [
+      "블레셋과의 전쟁에서 승리하고 돌아올 때",
+      "하나님의 법궤를 메고 성전에 들어갈 때",
+      "사울의 추격을 피해 광야에 숨었을 때",
+      "예루살렘 성벽을 재건하고 봉헌할 때"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 24편은 다윗이 하나님의 법궤를 메고 성전에 들어갈 때 부른 찬양입니다."
+  },
+  {
+    "id": "q008",
+    "origin": "modified",
+    "originalQuestionNo": 7,
+    "category": "1~44과",
+    "unit": "02과 하나님의 창조와 비전",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "시편 24:1-2",
+    "question": "소요리문답 제1문에서 가르치는 '사람의 제일 되는 목적'으로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "세상을 정복하고 번성하는 것",
+      "하나님을 영화롭게 하고 영원토록 그분을 즐거워하는 것",
+      "지혜를 쌓아 이웃을 섬기는 것",
+      "율법을 지켜 의롭다 함을 얻는 것"
+    ],
+    "answerIndex": 1,
+    "explanation": "소요리문답 1문: 사람의 제일 되는 목적은 하나님을 영화롭게 하고 영원토록 그분을 즐거워하는 것입니다. (원본 7번 복수정답을 단일정답으로 재구성)"
+  },
+  {
+    "id": "q009",
+    "origin": "modified",
+    "originalQuestionNo": 9,
+    "category": "1~44과",
+    "unit": "02과 하나님의 창조와 비전",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "시편 24:1",
+    "question": "시편 24편 1절에서 '땅과 거기에 충만한 것과 세계와 그 가운데 사는 자들'이 다 여호와의 것인 근본 이유는 무엇인가요?",
+    "choices": [
+      "여호와께서 온 세상을 창조하셨기 때문",
+      "사람들이 여호와께 바쳤기 때문",
+      "여호와께서 가장 강한 왕이시기 때문",
+      "천사들이 여호와를 섬기기 때문"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 24:1-2 — 온 세상의 창조주이신 여호와께서 지으셨기에 모든 것이 여호와의 소유입니다."
+  },
+  {
+    "id": "q010",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "02과 하나님의 창조와 비전",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 24:2",
+    "question": "시편 24편 2절에서 여호와께서 세상의 터를 세우신 곳으로 언급된 '바다'와 '강들'이 고대인의 시각에서 상징하는 의미는 무엇인가요?",
+    "choices": [
+      "풍요와 축복",
+      "혼돈과 무질서",
+      "평안과 안식",
+      "심판과 멸망"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 24:2 — 고대인의 시각에서 바다와 강은 혼돈과 무질서를 의미하며, 하나님은 그 위에 질서 있는 세상을 세우셨습니다."
+  },
+  {
+    "id": "q011",
+    "origin": "modified",
+    "originalQuestionNo": 12,
+    "category": "1~44과",
+    "unit": "03과 하나님과의 관계 파괴",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 3:4-5",
+    "question": "창세기 3장에서 뱀이 하와를 유혹하며 한 말에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "너희가 결코 죽지 아니하리라",
+      "너희 눈이 밝아지리라",
+      "하나님과 같이 되어 선악을 알리라",
+      "하나님의 능력을 받아 땅을 다스리리라"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 3:4-5 — 뱀은 죽지 않을 것, 눈이 밝아져 하나님과 같이 되어 선악을 알게 될 것이라고 유혹했습니다."
+  },
+  {
+    "id": "q012",
+    "origin": "modified",
+    "originalQuestionNo": 13,
+    "category": "1~44과",
+    "unit": "03과 하나님과의 관계 파괴",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 3:7-10",
+    "question": "아담과 하와가 선악과를 먹은 직후 보인 반응으로 옳지 않은 것은 무엇인가요?",
+    "choices": [
+      "자신들이 벗은 줄을 깨달았다",
+      "무화과나무 잎을 엮어 치마로 삼았다",
+      "하나님의 낯을 피하여 동산 나무 사이에 숨었다",
+      "하나님께 즉시 회개의 제사를 드렸다"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 3:7-8 — 아담과 하와는 벗은 줄을 알고 무화과나무 잎으로 치마를 만들었으며, 두려워하며 나무 사이에 숨었습니다."
+  },
+  {
+    "id": "q013",
+    "origin": "modified",
+    "originalQuestionNo": 14,
+    "category": "1~44과",
+    "unit": "03과 하나님과의 관계 파괴",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 3:14-19",
+    "question": "창세기 3장 14~19절에 기록된 하나님의 심판 내용으로 잘못 설명한 것은 무엇인가요?",
+    "choices": [
+      "뱀은 저주를 받아 배로 다니고 평생 흙을 먹을 것이다",
+      "여자는 임신의 고통이 크게 더해지고 남편의 다스림을 받을 것이다",
+      "아담은 평생 수고하여야 땅의 소산을 먹을 것이다",
+      "땅은 흙이니 다시 흙으로 돌아갈 것이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 3:19 — '너는 흙이니 흙으로 돌아갈 것이니라'고 하신 대상은 땅이 아니라 사람(아담)입니다."
+  },
+  {
+    "id": "q014",
+    "origin": "modified",
+    "originalQuestionNo": 10,
+    "category": "1~44과",
+    "unit": "03과 하나님과의 관계 파괴",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 3:6",
+    "question": "아담과 하와가 하나님께 불순종하여 처음 지은 죄의 내용은 무엇인가요?",
+    "choices": [
+      "선악을 알게 하는 나무의 열매를 먹은 것",
+      "안식일을 기억하여 지키지 않은 것",
+      "에덴동산의 짐승을 돌보지 않은 것",
+      "제사 드릴 제물을 준비하지 않은 것"
+    ],
+    "answerIndex": 0,
+    "explanation": "창세기 3:6 — 하나님이 먹지 말라 명하신 선악을 알게 하는 나무의 열매를 따먹었습니다."
+  },
+  {
+    "id": "q015",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "03과 하나님과의 관계 파괴",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 3:15",
+    "question": "창세기 3장 15절에서 하나님이 뱀에게 선포하신 말씀으로 옳은 것은 무엇인가요?",
+    "choices": [
+      "여자의 후손은 뱀의 발꿈치를, 뱀은 여자의 후손의 머리를 상하게 할 것이다",
+      "여자의 후손은 뱀의 머리를, 뱀은 여자의 후손의 발꿈치를 상하게 할 것이다",
+      "아담의 후손이 뱀을 쫓아내고 동산을 영원히 지킬 것이다",
+      "뱀과 여자의 후손이 서로 화목하게 될 것이다"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 3:15 — '여자의 후손은 네 머리를 상하게 할 것이요 너는 그의 발꿈치를 상하게 할 것이니라'"
+  },
+  {
+    "id": "q016",
+    "origin": "modified",
+    "originalQuestionNo": 15,
+    "category": "1~44과",
+    "unit": "04과 하나님의 약속과 회복",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "골로새서 1:15-20",
+    "question": "골로새서 1장 15~20절이 증언하는 예수 그리스도에 대한 설명으로 옳지 않은 것은 무엇인가요?",
+    "choices": [
+      "보이지 아니하는 하나님의 형상이시다",
+      "몸인 교회의 머리시며 만물보다 먼저 계신다",
+      "죽은 자들 가운데서 먼저 나신 이시다",
+      "만물이 창조된 이후에 비로소 나타나신 피조물이시다"
+    ],
+    "answerIndex": 3,
+    "explanation": "골로새서 1:15-18 — 예수님은 만물보다 먼저 계시고 만물이 그에게서 창조되신 창조주이십니다. (원본 15번 '답 없음' 문항을 4지 단일정답으로 재구성)"
+  },
+  {
+    "id": "q017",
+    "origin": "modified",
+    "originalQuestionNo": 17,
+    "category": "1~44과",
+    "unit": "04과 하나님의 약속과 회복",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "골로새서 1:16",
+    "question": "골로새서 1장 16절을 바탕으로 만물과 예수 그리스도의 관계를 설명할 때 바르지 않은 것은 무엇인가요?",
+    "choices": [
+      "만물이 예수 안에서 창조되었다",
+      "만물이 예수로 말미암아(예수를 통해) 창조되었다",
+      "만물이 예수를 위하여 창조되었다",
+      "만물이 예수를 닮아 스스로 창조되었다"
+    ],
+    "answerIndex": 3,
+    "explanation": "골로새서 1:16 — 만물은 예수 안에서, 그로 말미암아, 그를 위하여 창조되었습니다."
+  },
+  {
+    "id": "q018",
+    "origin": "modified",
+    "originalQuestionNo": 18,
+    "category": "1~44과",
+    "unit": "04과 하나님의 약속과 회복",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "골로새서 1:20",
+    "question": "골로새서 1장 20절에서 예수께서 만물을 하나님과 화목하게 하시기 위해 이루신 일은 무엇인가요?",
+    "choices": [
+      "광야에서 사십 일간 금식하심",
+      "십자가의 피로 화평을 이루심",
+      "예루살렘 성전을 새롭게 지으심",
+      "제자들에게 새 율법을 주심"
+    ],
+    "answerIndex": 1,
+    "explanation": "골로새서 1:20 — '그의 십자가의 피로 화평을 이루사 만물 곧 땅에 있는 것들이나 하늘에 있는 것들이 그로 말미암아 자기와 화목하게 되기를 기뻐하심이라'"
+  },
+  {
+    "id": "q019",
+    "origin": "modified",
+    "originalQuestionNo": 16,
+    "category": "1~44과",
+    "unit": "04과 하나님의 약속과 회복",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "요한복음 14:9",
+    "question": "요한복음 14장 9절에서 예수께서 '나를 본 자는 곧 누구를 보았다'고 선언하셨나요?",
+    "choices": [
+      "아버지",
+      "선지자",
+      "천사",
+      "모세"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 14:9 — '나를 본 자는 아버지를 보았거늘 어찌하여 아버지를 보이라 하느냐'"
+  },
+  {
+    "id": "q020",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "04과 하나님의 약속과 회복",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 14:9",
+    "question": "요한복음 14장 9절에서 예수께서 '나를 본 자는 아버지를 보았거늘 어찌하여 아버지를 보이라 하느냐'고 말씀하신 제자는 누구인가요?",
+    "choices": [
+      "베드로",
+      "도마",
+      "빌립",
+      "안드레"
+    ],
+    "answerIndex": 2,
+    "explanation": "요한복음 14:9 — '예수께서 이르시되 빌립아 내가 이렇게 오래 너희와 함께 있으되 네가 나를 알지 못하느냐'"
+  },
+  {
+    "id": "q021",
+    "origin": "modified",
+    "originalQuestionNo": 19,
+    "category": "1~44과",
+    "unit": "05과 하나님의 형상",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "창세기 1:26-27",
+    "question": "하나님과 사람의 관계에 대한 설명으로 바르지 않은 것은 무엇인가요?",
+    "choices": [
+      "하나님은 사람을 자신의 형상과 모양대로 창조하셨다",
+      "'형상'은 하나님의 존재 방식을 반영하는 이미지이다",
+      "'모양'은 그 이미지가 담고 있는 성품이나 속성을 의미한다",
+      "인간은 하나님의 도움 없이 스스로 하나님을 완전히 반영한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "인간은 스스로 하나님을 반영하는 존재가 아니라, 하나님과의 관계 및 남녀 공동체 안에서 하나님의 형상을 반영합니다. (원본 19번 5지선다를 4지선다로 재구성)"
+  },
+  {
+    "id": "q022",
+    "origin": "modified",
+    "originalQuestionNo": 20,
+    "category": "1~44과",
+    "unit": "05과 하나님의 형상",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "창세기 2:18",
+    "question": "창세기 2장 18절에서 여호와 하나님이 혼자 사는 아담을 위해 지으시겠다고 하신 존재는 무엇인가요?",
+    "choices": [
+      "섬길 일꾼",
+      "돕는 배필",
+      "지킬 파수꾼",
+      "함께할 제자"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 2:18 — '사람이 혼자 사는 것이 좋지 아니하니 내가 그를 위하여 돕는 배필을 지으리라'"
+  },
+  {
+    "id": "q023",
+    "origin": "modified",
+    "originalQuestionNo": 23,
+    "category": "1~44과",
+    "unit": "05과 하나님의 형상",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 2:23",
+    "question": "하나님이 아담의 갈빗대로 만든 여자를 이끌어 오셨을 때, 아담이 한 고백에 포함되지 않는 말은 무엇인가요?",
+    "choices": [
+      "이는 내 뼈 중의 뼈요",
+      "살 중의 살이라",
+      "내게 돕는 배필을 주셨도다",
+      "남자에게서 취하였은즉 여자라 부르리라"
+    ],
+    "answerIndex": 2,
+    "explanation": "창세기 2:23 — '이는 내 뼈 중의 뼈요 살 중의 살이라 이것을 남자에게서 취하였은즉 여자라 부르리라'"
+  },
+  {
+    "id": "q024",
+    "origin": "modified",
+    "originalQuestionNo": 22,
+    "category": "1~44과",
+    "unit": "05과 하나님의 형상",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "창세기 2:19-20",
+    "question": "아담이 각 생물에게 이름을 지어 준 행위의 성경적 의미로 알맞지 않은 것은 무엇인가요?",
+    "choices": [
+      "하나님이 창조하신 피조물의 고유한 가치를 인정하는 행위이다",
+      "하나님께서 부여하신 창조의 가치를 존중하고 섬기는 행위이다",
+      "하나님의 형상을 관계적으로 실천하는 구체적인 방법이다",
+      "생물의 외형만 보고 인간 마음대로 서열을 매긴 행위이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 5과(35p) — 아담이 이름을 지어 준 것은 피조물의 고유한 가치를 인정하고 청지기로 섬기는 행위입니다."
+  },
+  {
+    "id": "q025",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "05과 하나님의 형상",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 2:19-20",
+    "question": "창세기 2장 19~20절에서 하나님이 흙으로 지으신 각종 들짐승과 공중의 새를 아담에게로 이끌어 가신 까닭은 무엇인가요?",
+    "choices": [
+      "아담이 그것들을 무엇이라고 부르나(이름을 짓나) 보시려고",
+      "아담이 그것들을 제물로 바치게 하시려고",
+      "아담이 가장 강한 짐승을 택하여 다스리게 하시려고",
+      "아담에게 밭을 갈 짐승을 골라 주시려고"
+    ],
+    "answerIndex": 0,
+    "explanation": "창세기 2:19 — '아담이 무엇이라고 부르나 보시려고 그것들을 그에게로 이끌어 가시니 아담이 각 생물을 부르는 것이 곧 그 이름이 되었더라'"
+  },
+  {
+    "id": "q026",
+    "origin": "modified",
+    "originalQuestionNo": 24,
+    "category": "1~44과",
+    "unit": "06과 정체성의 타락",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 4:4",
+    "question": "창세기 4장에서 여호와께서 받으신 아벨의 제물은 무엇이었나요?",
+    "choices": [
+      "땅의 첫 소산",
+      "소의 첫 새끼와 기름",
+      "양의 첫 새끼와 그 기름",
+      "고운 밀가루와 감람유"
+    ],
+    "answerIndex": 2,
+    "explanation": "창세기 4:4 — '아벨은 자기도 양의 첫 새끼와 그 기름으로 드렸더니 여호와께서 아벨과 그의 제물은 받으셨으나'"
+  },
+  {
+    "id": "q027",
+    "origin": "modified",
+    "originalQuestionNo": 26,
+    "category": "1~44과",
+    "unit": "06과 정체성의 타락",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "창세기 4:4, 히브리서 11:4",
+    "question": "히브리서 11장 4절은 아벨이 가인보다 더 나은 제사를 하나님께 드릴 수 있었던 이유를 무엇이라고 밝히나요?",
+    "choices": [
+      "겸손으로",
+      "사랑으로",
+      "믿음으로",
+      "열심으로"
+    ],
+    "answerIndex": 2,
+    "explanation": "히브리서 11:4 — '믿음으로 아벨은 가인보다 더 나은 제사를 하나님께 드림으로 의로운 자라 하시는 증거를 얻었으니'"
+  },
+  {
+    "id": "q028",
+    "origin": "modified",
+    "originalQuestionNo": 28,
+    "category": "1~44과",
+    "unit": "06과 정체성의 타락",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "시편 53:1",
+    "question": "시편 53편 1절이 묘사하는 '어리석은 자'의 특징에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "마음에 이르기를 하나님이 없다 한다",
+      "부패하며 가증한 악을 행한다",
+      "선을 행하는 자가 없다",
+      "지혜를 배우기 싫어하여 율법을 버린다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 53:1 — '어리석은 자는 그의 마음에 이르기를 하나님이 없다 하도다 그들은 부패하며 가증한 악을 행함이여 선을 행하는 자가 없도다'"
+  },
+  {
+    "id": "q029",
+    "origin": "modified",
+    "originalQuestionNo": 25,
+    "category": "1~44과",
+    "unit": "06과 정체성의 타락",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 4:1",
+    "question": "창세기 4장 1절에서 하와가 첫아들 가인을 낳고 기뻐하며 드린 고백은 무엇인가요?",
+    "choices": [
+      "내가 여호와로 말미암아 득남하였다",
+      "여호와께서 나의 눈물을 닦아 주셨다",
+      "여호와께서 내게 큰 복을 허락하셨다",
+      "나의 기도를 하늘에서 들으셨다"
+    ],
+    "answerIndex": 0,
+    "explanation": "창세기 4:1 — '하와가 임신하여 가인을 낳고 이르되 내가 여호와로 말미암아 득남하였다 하니라'"
+  },
+  {
+    "id": "q030",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "06과 정체성의 타락",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 4:9-12",
+    "question": "아벨을 죽인 가인에게 하나님이 내리신 징계로 창세기 4장 12절에 기록된 내용은 무엇인가요?",
+    "choices": [
+      "가인의 가족이 모두 흩어져 사라지리라",
+      "땅이 다시는 그 효력을 주지 않고 땅에서 피하며 유리하는 자가 되리라",
+      "가인이 평생 말을 하지 못하게 되리라",
+      "가인의 양 떼가 모두 병들어 죽으리라"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 4:12 — '네가 밭을 갈아도 땅이 다시는 그 효력을 네게 주지 아니할 것이요 너는 땅에서 피하며 유리하는 자가 되리라'"
+  },
+  {
+    "id": "q031",
+    "origin": "modified",
+    "originalQuestionNo": 29,
+    "category": "1~44과",
+    "unit": "07과 새로운 피조물",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "요한복음 4:23-24",
+    "question": "요한복음 4장에서 예수께서 사마리아 여인에게 말씀하신 '참되게 예배하는 자'의 예배 방식은 무엇인가요?",
+    "choices": [
+      "영과 진리로",
+      "마음과 정성으로",
+      "율법과 회개로",
+      "찬양과 기도로"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 4:23-24 — '아버지께 참되게 예배하는 자들은 영과 진리로 예배할 때가 오나니'"
+  },
+  {
+    "id": "q032",
+    "origin": "modified",
+    "originalQuestionNo": 32,
+    "category": "1~44과",
+    "unit": "07과 새로운 피조물",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 4:15-20",
+    "question": "요한복음 4장에 등장하는 사마리아 여인에 대한 설명으로 사실과 다른 것은 무엇인가요?",
+    "choices": [
+      "이전에 남편이 다섯 있었다",
+      "예수님의 말씀을 듣고 선지자라고 고백했다",
+      "예수님께 영원히 목마르지 않는 물을 달라고 요청했다",
+      "우리 조상들은 예루살렘에서 예배했다고 말했다"
+    ],
+    "answerIndex": 3,
+    "explanation": "요한복음 4:20 — 여인은 '우리 조상들은 이 산(그리심 산)에서 예배하였는데 당신들의 말은 예배할 곳이 예루살렘에 있다 하더이다'라고 말했습니다."
+  },
+  {
+    "id": "q033",
+    "origin": "modified",
+    "originalQuestionNo": 33,
+    "category": "1~44과",
+    "unit": "07과 새로운 피조물",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "고린도후서 5:17",
+    "question": "고린도후서 5장 17절에 따르면 누구 안에 있으면 '이전 것은 지나갔으니 보라 새 것이 되었도다'라고 하는 새로운 피조물이 되나요?",
+    "choices": [
+      "율법",
+      "교회",
+      "그리스도",
+      "천사"
+    ],
+    "answerIndex": 2,
+    "explanation": "고린도후서 5:17 — '그런즉 누구든지 그리스도 안에 있으면 새로운 피조물이라 이전 것은 지나갔으니 보라 새 것이 되었도다'"
+  },
+  {
+    "id": "q034",
+    "origin": "modified",
+    "originalQuestionNo": 30,
+    "category": "1~44과",
+    "unit": "07과 새로운 피조물",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 4:14",
+    "question": "요한복음 4장 14절에서 예수께서 주시는 '영원히 목마르지 않는 물'을 본문에서는 무엇이 되리라고 표현했나요?",
+    "choices": [
+      "그 속에서 영생하도록 솟아나는 샘물",
+      "사막을 적시는 마르지 않는 강물",
+      "우물을 길으러 오지 않아도 되는 단물",
+      "모든 병을 고치는 생명의 약수"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 4:14 — '내가 주는 물은 그 속에서 영생하도록 솟아나는 샘물이 되리라'"
+  },
+  {
+    "id": "q035",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "07과 새로운 피조물",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 4:22",
+    "question": "요한복음 4장 22절에서 예수께서 사마리아 여인에게 '너희는 알지 못하는 것을 예배하고 우리는 아는 것을 예배하노니' 하시며 구원이 누구에게서 난다고 말씀하셨나요?",
+    "choices": [
+      "유대인에게서",
+      "사마리아인에게서",
+      "레위 지파에서",
+      "갈릴리에서"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 4:22 — '이는 구원이 유대인에게서 남이라'"
+  },
+  {
+    "id": "q036",
+    "origin": "modified",
+    "originalQuestionNo": 34,
+    "category": "1~44과",
+    "unit": "08과 부르심에 반응하는 자",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 12:2-3",
+    "question": "창세기 12장 2~3절에서 하나님이 아브람을 부르시며 약속하신 복에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "큰 민족을 이루게 하시겠다",
+      "복을 주어 이름을 창대하게 하시겠다",
+      "땅의 모든 족속이 너로 말미암아 복을 얻을 것이다",
+      "네가 어디를 가든지 전쟁에서 승리하고 형통하리라"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 12:2-3 — 큰 민족, 복과 창대한 이름, 땅의 모든 족속이 복을 얻는 약속이 주어졌습니다."
+  },
+  {
+    "id": "q037",
+    "origin": "modified",
+    "originalQuestionNo": 35,
+    "category": "1~44과",
+    "unit": "08과 부르심에 반응하는 자",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "창세기 12:1",
+    "question": "하나님의 부르심을 받은 '아브람'이라는 이름의 뜻으로 옳은 것은 무엇인가요?",
+    "choices": [
+      "열방의 왕",
+      "고귀한 아버지",
+      "복을 나누는 자",
+      "믿음의 조상"
+    ],
+    "answerIndex": 1,
+    "explanation": "공과 8과(46p) — '아브람'의 뜻은 '고귀한 아버지'입니다."
+  },
+  {
+    "id": "q038",
+    "origin": "modified",
+    "originalQuestionNo": 38,
+    "category": "1~44과",
+    "unit": "08과 부르심에 반응하는 자",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 12:1",
+    "question": "창세기 12장 1절에서 하나님이 아브람에게 떠나라고 명하신 세 가지에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "고향",
+      "친척",
+      "친구",
+      "아버지의 집"
+    ],
+    "answerIndex": 2,
+    "explanation": "창세기 12:1 — '너는 너의 고향과 친척과 아버지의 집을 떠나 내가 네게 보여 줄 땅으로 가라'"
+  },
+  {
+    "id": "q039",
+    "origin": "modified",
+    "originalQuestionNo": 37,
+    "category": "1~44과",
+    "unit": "08과 부르심에 반응하는 자",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "베드로전서 1:1-2",
+    "question": "베드로가 성도들을 가리켜 '세상 속에서 나그네로 산다'고 부른 참된 의미는 무엇인가요?",
+    "choices": [
+      "세상에서 살지만 세상에 속하지 않고 하나님 나라 백성으로 살아가는 것",
+      "집과 재산을 두지 않고 여러 지역을 떠돌며 살아가는 것",
+      "세상 사람들과 일절 교제하지 않고 홀로 살아가는 것",
+      "세상의 흐름에 맞추어 갈등 없이 살아가는 것"
+    ],
+    "answerIndex": 0,
+    "explanation": "공과 8과(47p) — 나그네의 삶은 세상 속에 살되 세상 가치에 속하지 않고 하나님 백성으로 살아가는 것입니다."
+  },
+  {
+    "id": "q040",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "08과 부르심에 반응하는 자",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 12:4-5",
+    "question": "창세기 12장 4절에 기록된 아브람이 여호와의 말씀을 따라 하란을 떠날 때의 나이는 몇 세였나요?",
+    "choices": [
+      "65세",
+      "70세",
+      "75세",
+      "80세"
+    ],
+    "answerIndex": 2,
+    "explanation": "창세기 12:4 — '아브람이 하란을 떠날 때에 칠십오 세였더라'"
+  },
+  {
+    "id": "q041",
+    "origin": "modified",
+    "originalQuestionNo": 41,
+    "category": "1~44과",
+    "unit": "09과 하나님이 세운 가정",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "시편 127:4-5",
+    "question": "시편 127편 5절에서 성문에서 원수와 담판할 때 수치를 당하지 않는 복된 사람은 어떤 사람인가요?",
+    "choices": [
+      "화살통에 화살이 가득한 자",
+      "견고한 성벽을 높이 쌓은 자",
+      "많은 재물을 창고에 모은 자",
+      "밤낮으로 깨어 성을 지키는 자"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 127:5 — '이것이 그의 화살통에 가득한 자는 복되도다 그들이 성문에서 그들의 원수와 담판할 때에 수치를 당하지 아니하리로다'"
+  },
+  {
+    "id": "q042",
+    "origin": "modified",
+    "originalQuestionNo": 42,
+    "category": "1~44과",
+    "unit": "09과 하나님이 세운 가정",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "시편 127:1-5",
+    "question": "성경적 가정관에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "가정은 하나님께서 직접 세우신 공동체이다",
+      "자녀는 하나님께서 주신 기업이자 선물이다",
+      "가정은 하나님이 돌보시며 구원의 통로가 된다",
+      "하나님이 계시지 않아도 가족끼리 화목하면 참된 복이 된다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 127:1 — 여호와께서 집을 세우지 아니하시면 세우는 자의 수고가 헛됩니다. (원본 42번 5지선다를 4지선다로 재구성)"
+  },
+  {
+    "id": "q043",
+    "origin": "modified",
+    "originalQuestionNo": 43,
+    "category": "1~44과",
+    "unit": "09과 하나님이 세운 가정",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "시편 127:3",
+    "question": "시편 127편 3절에서 '자식들은 여호와의 기업이요 태의 열매는 그의 무엇'이라고 노래하나요?",
+    "choices": [
+      "상급",
+      "면류관",
+      "보배",
+      "영광"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 127:3 — '보라 자식들은 여호와의 기업이요 태의 열매는 그의 상급이로다'"
+  },
+  {
+    "id": "q044",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "09과 하나님이 세운 가정",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "시편 127:2",
+    "question": "시편 127편 2절에서 일찍이 일어나고 늦게 누우며 수고의 떡을 먹음이 헛되다고 한 뒤, 여호와께서 그의 사랑하시는 자에게는 무엇을 주신다고 노래하나요?",
+    "choices": [
+      "잠",
+      "재물",
+      "지혜",
+      "장수"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 127:2 — '그러므로 여호와께서 그의 사랑하시는 자에게는 잠을 주시는도다'"
+  },
+  {
+    "id": "q045",
+    "origin": "modified",
+    "originalQuestionNo": 44,
+    "category": "1~44과",
+    "unit": "10과 하나님이 돌보시는 가정",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "마가복음 10:9",
+    "question": "하나님이 짝지어 주시어 한 몸을 이룬 부부를 나눌 수 없다고 예수께서 말씀하신 대상은 누구인가요?",
+    "choices": [
+      "제사장",
+      "사람",
+      "부모",
+      "율법사"
+    ],
+    "answerIndex": 1,
+    "explanation": "마가복음 10:9 — '그러므로 하나님이 짝지어 주신 것을 사람이 나누지 못할지니라'"
+  },
+  {
+    "id": "q046",
+    "origin": "modified",
+    "originalQuestionNo": 45,
+    "category": "1~44과",
+    "unit": "10과 하나님이 돌보시는 가정",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도전서 7:12-13",
+    "question": "고린도전서 7장에서 바울은 신자가 믿지 않는 배우자와 결혼했을 때 어떤 경우라면 버리지 말고 함께 살라고 권면했나요?",
+    "choices": [
+      "믿지 않는 배우자가 함께 살기를 원할 때",
+      "자녀가 장성할 때까지",
+      "경제적으로 형편이 넉넉할 때",
+      "친척들이 반대하지 않을 때"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도전서 7:12-13 — 믿지 아니하는 아내나 남편이 함께 살기를 좋아하거든 버리지 말라고 권면했습니다."
+  },
+  {
+    "id": "q047",
+    "origin": "modified",
+    "originalQuestionNo": 47,
+    "category": "1~44과",
+    "unit": "10과 하나님이 돌보시는 가정",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도전서 7:14-16",
+    "question": "고린도전서 7장 14~16절에서 믿는 배우자가 믿지 않는 배우자와 함께 살아갈 때 기대할 수 있는 영적 열매는 무엇인가요?",
+    "choices": [
+      "세상의 재물이 풍성해진다",
+      "믿는 배우자로 말미암아 거룩해지고 구원할 수 있다",
+      "다툼이 완전히 사라지고 병이 낫는다",
+      "이웃에게 큰 칭찬과 명예를 얻는다"
+    ],
+    "answerIndex": 1,
+    "explanation": "고린도전서 7:14, 16 — 믿는 배우자로 말미암아 거룩하게 되고 배우자를 구원할 소망이 있습니다."
+  },
+  {
+    "id": "q048",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "10과 하나님이 돌보시는 가정",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "잠언 17:1",
+    "question": "잠언 17장 1절에 따르면 '제육이 집에 가득하고도 다투는 것'보다 더 나은 것은 무엇인가요?",
+    "choices": [
+      "마른 떡 한 조각만 있고도 화목하는 것",
+      "채소를 먹으며 서로 양보하는 것",
+      "가난해도 아침마다 기도하는 것",
+      "작은 집에 살며 감사하는 것"
+    ],
+    "answerIndex": 0,
+    "explanation": "잠언 17:1 — '마른 떡 한 조각만 있고도 화목하는 것이 제육이 집에 가득하고도 다투는 것보다 나으니라'"
+  },
+  {
+    "id": "q049",
+    "origin": "modified",
+    "originalQuestionNo": 49,
+    "category": "1~44과",
+    "unit": "11과 하나님이 회복하시는 가정",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "에베소서 5:32",
+    "question": "에베소서 5장에서 바울은 남편과 아내의 연합을 어떤 관계의 비밀로 비유하여 설명하나요?",
+    "choices": [
+      "목자와 양",
+      "주인과 종",
+      "그리스도와 교회",
+      "스승과 제자"
+    ],
+    "answerIndex": 2,
+    "explanation": "에베소서 5:32 — '이 비밀이 크도다 나는 그리스도와 교회에 대하여 말하노라'"
+  },
+  {
+    "id": "q050",
+    "origin": "modified",
+    "originalQuestionNo": 51,
+    "category": "1~44과",
+    "unit": "11과 하나님이 회복하시는 가정",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "에베소서 5:33",
+    "question": "에베소서 5장 33절에서 남편은 자기 자신같이 아내를 사랑하고, 아내는 자기 남편을 어떻게 대하라고 권면하나요?",
+    "choices": [
+      "존경하라",
+      "가르치라",
+      "섬기라",
+      "의지하라"
+    ],
+    "answerIndex": 0,
+    "explanation": "에베소서 5:33 — '너희도 각각 자기의 아내 사랑하기를 자신 같이 하고 아내도 자기 남편을 존경하라'"
+  },
+  {
+    "id": "q051",
+    "origin": "modified",
+    "originalQuestionNo": 48,
+    "category": "1~44과",
+    "unit": "11과 하나님이 회복하시는 가정",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "에베소서 5:23",
+    "question": "에베소서 5장에서 교회의 머리가 되시는 분은 누구라고 가르치나요?",
+    "choices": [
+      "그리스도",
+      "사도",
+      "대제사장",
+      "선지자"
+    ],
+    "answerIndex": 0,
+    "explanation": "에베소서 5장 — 그리스도께서 교회의 머리가 되십니다."
+  },
+  {
+    "id": "q052",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "11과 하나님이 회복하시는 가정",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "여호수아 24:15",
+    "question": "여호수아 24장 15절에서 여호수아가 이스라엘 앞에서 결단하며 선포한 신앙 고백은 무엇인가요?",
+    "choices": [
+      "오직 나와 내 집은 여호와를 섬기겠노라",
+      "나와 내 자손은 율법을 주야로 묵상하겠노라",
+      "우리 가문은 대대로 제사를 멈추지 않겠노라",
+      "오직 여호와만이 전쟁의 주인이시니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "여호수아 24:15 — '오직 나와 내 집은 여호와를 섬기겠노라'"
+  },
+  {
+    "id": "q053",
+    "origin": "modified",
+    "originalQuestionNo": 55,
+    "category": "1~44과",
+    "unit": "12과 예수님 안에서 한 가족 되기",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 14:13",
+    "question": "누가복음 14장 13절에서 예수께서 잔치를 베풀 때 초대하라고 언급하신 대상이 아닌 것은 무엇인가요?",
+    "choices": [
+      "가난한 자들",
+      "몸 불편한 자들",
+      "저는 자들과 맹인들",
+      "병들어 연약한 부유한 이웃"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 14:13 — 가난한 자들, 몸 불편한 자들, 저는 자들, 맹인들을 청하라고 하셨습니다. (원본 55번 5지선다를 4지선다로 재구성)"
+  },
+  {
+    "id": "q054",
+    "origin": "modified",
+    "originalQuestionNo": 57,
+    "category": "1~44과",
+    "unit": "12과 예수님 안에서 한 가족 되기",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "갈라디아서 3:28",
+    "question": "갈라디아서 3장 28절에서 '그리스도 예수 안에서 하나'라고 열거된 구분에 포함되지 않는 쌍은 무엇인가요?",
+    "choices": [
+      "유대인과 헬라인",
+      "종과 자유인",
+      "남자와 여자",
+      "의인과 죄인"
+    ],
+    "answerIndex": 3,
+    "explanation": "갈라디아서 3:28 — 유대인이나 헬라인, 종이나 자유인, 남자나 여자가 다 그리스도 예수 안에서 하나입니다. (원본 57번 7지선다를 4지선다로 재구성)"
+  },
+  {
+    "id": "q055",
+    "origin": "modified",
+    "originalQuestionNo": 54,
+    "category": "1~44과",
+    "unit": "12과 예수님 안에서 한 가족 되기",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "갈라디아서 3:29",
+    "question": "갈라디아서 3장 29절에서 그리스도의 것이 된 성도는 곧 아브라함의 자손이요 약속대로 무엇을 이을 자라고 했나요?",
+    "choices": [
+      "유업",
+      "면류관",
+      "영광",
+      "상급"
+    ],
+    "answerIndex": 0,
+    "explanation": "갈라디아서 3:29 — '너희가 그리스도의 것이면 곧 아브라함의 자손이요 약속대로 유업을 이을 자니라'"
+  },
+  {
+    "id": "q056",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "12과 예수님 안에서 한 가족 되기",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "로마서 12:12-13",
+    "question": "로마서 12장 12~13절에서 성도의 공동체적 삶으로 권면하지 않은 내용은 무엇인가요?",
+    "choices": [
+      "소망 중에 즐거워하며 환난 중에 참으라",
+      "기도에 항상 힘쓰라",
+      "성도들의 쓸 것을 공급하며 손 대접하기를 힘쓰라",
+      "스스로 높여 지도자의 자리에 오르라"
+    ],
+    "answerIndex": 3,
+    "explanation": "로마서 12:12-13 — 소망 중 즐거워함, 환난 중 인내, 항상 기도, 성도의 쓸 것 공급과 손 대접하기를 힘쓰라고 하셨습니다."
+  },
+  {
+    "id": "q057",
+    "origin": "modified",
+    "originalQuestionNo": 59,
+    "category": "1~44과",
+    "unit": "13과 창조와 배움의 목적",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 104:28-30",
+    "question": "시편 104편 28~30절에서 하나님이 피조물에게 행하시는 손길로 언급되지 않은 것은 무엇인가요?",
+    "choices": [
+      "손을 펴신즉 좋은 것으로 만족하게 하신다",
+      "낯을 숨기신즉 그들이 떨고 호흡을 거두신다",
+      "주의 영을 보내어 지면을 새롭게 하신다",
+      "모든 피조물을 세상에 자랑하신다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 104:28-30 — 주시고 손을 펴시며 낯을 숨기시고 영을 보내시는 손길이 기록되어 있습니다. (원본 59번 5지선다 재구성)"
+  },
+  {
+    "id": "q058",
+    "origin": "modified",
+    "originalQuestionNo": 61,
+    "category": "1~44과",
+    "unit": "13과 창조와 배움의 목적",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "시편 104:24",
+    "question": "시편 104편 24절의 찬양 내용에 직접 나오지 않는 표현은 무엇인가요?",
+    "choices": [
+      "주께서 하신 일이 어찌 그리 많은지요",
+      "지혜로 그들을 다 지으셨다",
+      "주께서 지으신 것들이 땅에 가득하다",
+      "주께서 모든 보물을 하늘에 쌓으셨다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 104:24 — '여호와여 주께서 하신 일이 어찌 그리 많은지요 주께서 지혜로 그들을 다 지으셨으니 주께서 지으신 것들이 땅에 가득하니이다'"
+  },
+  {
+    "id": "q059",
+    "origin": "modified",
+    "originalQuestionNo": 62,
+    "category": "1~44과",
+    "unit": "13과 창조와 배움의 목적",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "시편 104:33-34",
+    "question": "시편 104편에서 시인이 평생토록 찬양하기로 결단하며 즐거움의 근원으로 삼은 분은 누구인가요?",
+    "choices": [
+      "자연 세계",
+      "여호와",
+      "이웃 공동체",
+      "왕과 지도자"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 104:33-34 — '내가 평생토록 여호와께 노래하며... 나는 여호와로 말미암아 즐거워하리로다'"
+  },
+  {
+    "id": "q060",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "13과 창조와 배움의 목적",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 104:26",
+    "question": "시편 104편 26절에서 크고 넓은 바다에 배들이 다니며 그 속에서 놀도록 주께서 지으신 존재로 언급된 이름은 무엇인가요?",
+    "choices": [
+      "리워야단",
+      "베헤못",
+      "스랍",
+      "그룹"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 104:26 — '그 곳에는 배들이 다니며 주께서 지으신 리워야단이 그 속에서 노나이다'"
+  },
+  {
+    "id": "q061",
+    "origin": "modified",
+    "originalQuestionNo": 63,
+    "category": "1~44과",
+    "unit": "14과 배움의 목적의 타락",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 11:2",
+    "question": "동방으로 옮겨가던 사람들이 거대한 성읍과 탑을 쌓으려고 머문 평지의 이름은 무엇인가요?",
+    "choices": [
+      "두라 평지",
+      "시날 평지",
+      "시내 평지",
+      "갈멜 평지"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 11:2 — '이에 그들이 동방으로 옮기다가 시날 평지를 만나 거기 거류하며'"
+  },
+  {
+    "id": "q062",
+    "origin": "modified",
+    "originalQuestionNo": 66,
+    "category": "1~44과",
+    "unit": "14과 배움의 목적의 타락",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 11:9",
+    "question": "창세기 11장 9절에서 온 땅의 언어를 뒤섞으신 사건에서 유래한 '바벨'이라는 이름의 뜻은 무엇인가요?",
+    "choices": [
+      "높아지다",
+      "혼잡하게 하다",
+      "흩어지다",
+      "거룩하게 하다"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 11:9 — '그러므로 그 이름을 바벨이라 하니 이는 여호와께서 거기서 온 땅의 언어를 혼잡하게 하셨음이니라'"
+  },
+  {
+    "id": "q063",
+    "origin": "modified",
+    "originalQuestionNo": 69,
+    "category": "1~44과",
+    "unit": "14과 배움의 목적의 타락",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "골로새서 2:8",
+    "question": "골로새서 2장 8절에서 철학과 헛된 속임수를 경계하며 밝히는 참된 배움의 목적은 무엇인가요?",
+    "choices": [
+      "세상의 초등학문을 통달하는 것",
+      "사람의 전통을 보존하는 것",
+      "그리스도를 따르는 것",
+      "자신의 명예를 높이는 것"
+    ],
+    "answerIndex": 2,
+    "explanation": "골로새서 2:8 — '이것은 사람의 전통과 세상의 초등학문을 따름이요 그리스도를 따름이 아니니라'"
+  },
+  {
+    "id": "q064",
+    "origin": "modified",
+    "originalQuestionNo": 65,
+    "category": "1~44과",
+    "unit": "14과 배움의 목적의 타락",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "골로새서 2:8",
+    "question": "골로새서 2장 8절에서 바울이 골로새 교회 성도들에게 사로잡히지 않도록 주의하라고 경고한 것은 무엇인가요?",
+    "choices": [
+      "철학과 헛된 속임수",
+      "율법과 거짓 예언",
+      "우상과 세상 음악",
+      "교만과 물질주의"
+    ],
+    "answerIndex": 0,
+    "explanation": "골로새서 2:8 — '누가 철학과 헛된 속임수로 너희를 사로잡을까 주의하라'"
+  },
+  {
+    "id": "q065",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "14과 배움의 목적의 타락",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 11:3",
+    "question": "창세기 11장 3절에서 시날 평지 사람들이 성읍과 탑을 쌓을 때 돌과 진흙 대신 사용한 건축 재료로 옳은 것은 무엇인가요?",
+    "choices": [
+      "돌 대신 나무, 진흙 대신 석회",
+      "돌 대신 벽돌, 진흙 대신 역청",
+      "돌 대신 쇠, 진흙 대신 모래",
+      "돌 대신 백향목, 진흙 대신 놋"
+    ],
+    "answerIndex": 1,
+    "explanation": "창세기 11:3 — '이에 벽돌로 돌을 대신하며 역청으로 진흙을 대신하고'"
+  },
+  {
+    "id": "q066",
+    "origin": "modified",
+    "originalQuestionNo": 70,
+    "category": "1~44과",
+    "unit": "15과 예수님 안에서 배움의 재정립",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "고린도전서 2:12-15",
+    "question": "고린도전서 2장에서 설명하는 '성령과 세상의 영'에 대한 내용 중 잘못된 것은 무엇인가요?",
+    "choices": [
+      "신자는 세상의 영이 아니라 하나님으로부터 온 영을 받았다",
+      "육에 속한 사람은 하나님의 성령의 일들을 어리석게 여긴다",
+      "하나님의 영을 따르는 자는 은혜로 주신 것들을 알게 된다",
+      "세상의 영을 따르는 자도 노력하면 영적인 일을 분별할 수 있다"
+    ],
+    "answerIndex": 3,
+    "explanation": "고린도전서 2:14 — 육에 속한 사람은 영적인 일을 알 수도 없나니 그러한 일은 영적으로 분별되기 때문입니다."
+  },
+  {
+    "id": "q067",
+    "origin": "modified",
+    "originalQuestionNo": 71,
+    "category": "1~44과",
+    "unit": "15과 예수님 안에서 배움의 재정립",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도전서 2:16",
+    "question": "고린도전서 2장 16절에서 바울이 우리가 가졌다고 선포한 것은 무엇인가요?",
+    "choices": [
+      "그리스도의 마음",
+      "철학의 지혜",
+      "율법의 지식",
+      "선지자의 능력"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도전서 2:16 — '누가 주의 마음을 알아서 주를 가르치겠느냐 그러나 우리가 그리스도의 마음을 가졌느니라'"
+  },
+  {
+    "id": "q068",
+    "origin": "modified",
+    "originalQuestionNo": 73,
+    "category": "1~44과",
+    "unit": "15과 예수님 안에서 배움의 재정립",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도전서 2:10",
+    "question": "고린도전서 2장 10절에서 '모든 것 곧 하나님의 깊은 것까지도 통달하시는 분'으로 소개된 분은 누구인가요?",
+    "choices": [
+      "선지자",
+      "성령",
+      "천사장",
+      "제사장"
+    ],
+    "answerIndex": 1,
+    "explanation": "고린도전서 2:10 — '성령은 모든 것 곧 하나님의 깊은 것까지도 통달하시느니라'"
+  },
+  {
+    "id": "q069",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "15과 예수님 안에서 배움의 재정립",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "고린도후서 10:5",
+    "question": "고린도후서 10장 5절에서 하나님 아는 것을 대적하여 높아진 것을 다 무너뜨리고 모든 생각을 사로잡아 누구에게 복종하게 하라고 말씀하나요?",
+    "choices": [
+      "그리스도",
+      "사도들",
+      "율법",
+      "교회 지도자"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도후서 10:5 — '하나님 아는 것을 대적하여 높아진 것을 다 무너뜨리고 모든 생각을 사로잡아 그리스도에게 복종하게 하니'"
+  },
+  {
+    "id": "q070",
+    "origin": "modified",
+    "originalQuestionNo": 76,
+    "category": "1~44과",
+    "unit": "16과 공감과 섬김을 위한 배움",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도전서 8:1-13",
+    "question": "고린도교회에서 발생한 '우상의 제물' 문제에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "지식이 있는 자들은 우상이 아무것도 아니라는 것을 알고 있었다",
+      "믿음이 약한 자들은 우상의 제물을 먹는 것에 양심의 부담이 있었다",
+      "바울은 자유가 약한 자들에게 걸림돌이 되지 않도록 조심하라고 경고했다",
+      "바울은 믿음이 약한 자들이 지식이 부족하다며 강하게 책망했다"
+    ],
+    "answerIndex": 3,
+    "explanation": "고린도전서 8:9-13 — 바울은 약한 자를 책망한 것이 아니라, 강한 자의 자유가 약한 자를 실족하게 하지 않도록 사랑을 강조했습니다."
+  },
+  {
+    "id": "q071",
+    "origin": "modified",
+    "originalQuestionNo": 78,
+    "category": "1~44과",
+    "unit": "16과 공감과 섬김을 위한 배움",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도전서 8:1",
+    "question": "고린도전서 8장 1절에서 '지식은 교만하게 하며 사랑은 무엇을 한다'고 기록되어 있나요?",
+    "choices": [
+      "마음을 편하게 한다",
+      "덕을 세운다",
+      "지혜를 더한다",
+      "허물을 감춘다"
+    ],
+    "answerIndex": 1,
+    "explanation": "고린도전서 8:1 — '지식은 교만하게 하며 사랑은 덕을 세우나니'"
+  },
+  {
+    "id": "q072",
+    "origin": "modified",
+    "originalQuestionNo": 79,
+    "category": "1~44과",
+    "unit": "16과 공감과 섬김을 위한 배움",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도전서 8:9, 11",
+    "question": "고린도전서 8장에서 지식 있는 자의 배려 없는 자유가 믿음이 약한 형제에게 가져오는 결과로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "걸려 넘어지고 멸망하게 한다",
+      "지식이 늘어나고 담대해진다",
+      "교회를 떠나 멀리 이주한다",
+      "율법을 더 엄격히 지키게 된다"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도전서 8:9, 11 — 약한 자들에게 걸려 넘어지게 하고 멸망하게 합니다. (원본 79번 복수정답을 단일정답으로 재구성)"
+  },
+  {
+    "id": "q073",
+    "origin": "modified",
+    "originalQuestionNo": 77,
+    "category": "1~44과",
+    "unit": "16과 공감과 섬김을 위한 배움",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도전서 8:13",
+    "question": "고린도전서 8장 13절에서 바울은 만일 음식이 내 형제를 실족하게 한다면 자신은 어떻게 결단하겠다고 했나요?",
+    "choices": [
+      "영원히 고기를 먹지 아니하겠다",
+      "형제를 따로 불러 설득하겠다",
+      "다른 지역으로 옮겨 먹겠다",
+      "식사 전에 두 번 감사 기도하겠다"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도전서 8:13 — '나는 영원히 고기를 먹지 아니하여 내 형제를 실족하지 않게 하리라'"
+  },
+  {
+    "id": "q074",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "16과 공감과 섬김을 위한 배움",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "빌립보서 2:5",
+    "question": "빌립보서 2장 5절에서 '너희 안에 이 마음을 품으라 곧 누구의 마음이니'라고 권면하나요?",
+    "choices": [
+      "그리스도 예수의 마음",
+      "선지자들의 마음",
+      "다윗의 마음",
+      "천사들의 마음"
+    ],
+    "answerIndex": 0,
+    "explanation": "빌립보서 2:5 — '너희 안에 이 마음을 품으라 곧 그리스도 예수의 마음이니'"
+  },
+  {
+    "id": "q075",
+    "origin": "modified",
+    "originalQuestionNo": 82,
+    "category": "1~44과",
+    "unit": "17과 세상을 돌보는 청지기 사명",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "창세기 1:28, 2:15",
+    "question": "하나님이 인간에게 주신 '문화 명령'의 의미로 옳지 않은 것은 무엇인가요?",
+    "choices": [
+      "창조 세계를 잘 다스리고 보존한다",
+      "창조 세계의 질서를 지키며 확장해 나간다",
+      "창조 세계를 통해 하나님의 임재와 일하심을 드러낸다",
+      "창조 세계를 통해 인간의 최대 경제적 이익을 얻어낸다"
+    ],
+    "answerIndex": 3,
+    "explanation": "문화 명령은 자기 이익 추구가 아니라 청지기로서 창조 세계를 돌보고 보존하며 하나님의 영광을 드러내는 사명입니다."
+  },
+  {
+    "id": "q076",
+    "origin": "modified",
+    "originalQuestionNo": 83,
+    "category": "1~44과",
+    "unit": "17과 세상을 돌보는 청지기 사명",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 2:15",
+    "question": "창세기 2장 15절의 '경작하며 지키게 하시고'라는 말씀에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "세상과 환경을 돌보고 보존하라는 뜻이다",
+      "섬김과 책임으로 문화를 발전시키라는 뜻이다",
+      "'지키다'에는 준수하다, 보존하다, 주의하다의 의미가 있다",
+      "세상의 소유권을 가지고 자기중심적 성취를 이루라는 뜻이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 2:15 — 인간은 세상의 소유주가 아니라 하나님께 위임받아 경작하고 지키는 청지기입니다."
+  },
+  {
+    "id": "q077",
+    "origin": "modified",
+    "originalQuestionNo": 80,
+    "category": "1~44과",
+    "unit": "17과 세상을 돌보는 청지기 사명",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "창세기 1:28",
+    "question": "'생육하고 번성하여 땅에 충만하라, 땅을 정복하라, 다스리라'는 청지기 사명(문화 명령)이 기록된 구절은 어디인가요?",
+    "choices": [
+      "창세기 1장 8절",
+      "창세기 1장 14절",
+      "창세기 1장 18절",
+      "창세기 1장 28절"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 1:28 — 하나님이 사람에게 복을 주시며 주신 문화 명령 구절입니다."
+  },
+  {
+    "id": "q078",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "17과 세상을 돌보는 청지기 사명",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "창세기 2:10-14",
+    "question": "창세기 2장 10~14절에 기록된 에덴에서 흘러나와 갈라진 네 강의 이름과 지역 연결로 옳지 않은 것은 무엇인가요?",
+    "choices": [
+      "첫째 강 비손 — 금이 있는 하윌라 온 땅을 둘렀다",
+      "둘째 강 기혼 — 구스 온 땅을 둘렀다",
+      "셋째 강 힛데겔 — 앗수르 동쪽으로 흘렀다",
+      "넷째 강 요단 — 가나안 남쪽으로 흘렀다"
+    ],
+    "answerIndex": 3,
+    "explanation": "창세기 2:11-14 — 네 강은 비손(하윌라), 기혼(구스), 힛데겔(앗수르 동쪽), 그리고 넷째 강은 '유브라데'입니다."
+  },
+  {
+    "id": "q079",
+    "origin": "modified",
+    "originalQuestionNo": 87,
+    "category": "1~44과",
+    "unit": "18과 세상의 가치를 경계하는 삶",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "요한복음 3:19",
+    "question": "요한복음 3장 19절에서 말씀하는 정죄의 이유는 사람들이 빛이 세상에 왔으되 무엇을 더 사랑했기 때문인가요?",
+    "choices": [
+      "빛보다 어두움을",
+      "말씀보다 재물을",
+      "영광보다 명예를",
+      "진리보다 율법을"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 3:19 — '빛이 세상에 왔으되 사람들이 자기 행위가 악하므로 빛보다 어두움을 더 사랑한 것이니라'"
+  },
+  {
+    "id": "q080",
+    "origin": "modified",
+    "originalQuestionNo": 89,
+    "category": "1~44과",
+    "unit": "18과 세상의 가치를 경계하는 삶",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "로마서 13:14",
+    "question": "로마서 13장 14절에서 '오직 주 예수 그리스도로 옷 입고' 이어서 강조하는 삶의 태도는 무엇인가요?",
+    "choices": [
+      "정욕을 위하여 육신의 일을 도모하지 말라",
+      "세상의 모든 관계를 끊고 홀로 살라",
+      "재물을 모두 팔아 광야로 가라",
+      "어려운 율법을 하루도 빠짐없이 암송하라"
+    ],
+    "answerIndex": 0,
+    "explanation": "로마서 13:14 — '오직 주 예수 그리스도로 옷 입고 정욕을 위하여 육신의 일을 도모하지 말라'"
+  },
+  {
+    "id": "q081",
+    "origin": "modified",
+    "originalQuestionNo": 90,
+    "category": "1~44과",
+    "unit": "18과 세상의 가치를 경계하는 삶",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "로마서 13:13",
+    "question": "로마서 13장 13절에서 '낮에와 같이 단정히 행하라'며 경계한 육신의 일에 직접 언급되지 않은 것은 무엇인가요?",
+    "choices": [
+      "방탕하거나 술 취하지 말라",
+      "음란하거나 호색하지 말라",
+      "다투거나 시기하지 말라",
+      "비방하거나 조롱하지 말라"
+    ],
+    "answerIndex": 3,
+    "explanation": "로마서 13:13 — 단정히 행하고 방탕·술취함·음란·호색·다툼·시기를 경계했습니다. (원본 90번 5지선다 재구성)"
+  },
+  {
+    "id": "q082",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "18과 세상의 가치를 경계하는 삶",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한일서 2:16",
+    "question": "요한일서 2장 16절에서 '아버지께로부터 온 것이 아니요 세상으로부터 온 것'으로 열거된 세 가지에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "육신의 정욕",
+      "안목의 정욕",
+      "이생의 자랑",
+      "마음의 교만"
+    ],
+    "answerIndex": 3,
+    "explanation": "요한일서 2:16 — '육신의 정욕과 안목의 정욕과 이생의 자랑이니 다 아버지께로부터 온 것이 아니요 세상으로부터 온 것이라'"
+  },
+  {
+    "id": "q083",
+    "origin": "modified",
+    "originalQuestionNo": 93,
+    "category": "1~44과",
+    "unit": "19과 세상의 빛과 소금",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "요한복음 8:12",
+    "question": "요한복음 8장 12절에서 예수께서 자신을 가리켜 직접 선언하신 말씀은 무엇인가요?",
+    "choices": [
+      "나는 세상의 빛이니",
+      "나는 생명의 떡이니",
+      "나는 선한 목자라",
+      "나는 참포도나무요"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 8:12 — '나는 세상의 빛이니 나를 따르는 자는 어둠에 다니지 아니하고 생명의 빛을 얻으리라' (원본 93번 7지선다 재구성)"
+  },
+  {
+    "id": "q084",
+    "origin": "modified",
+    "originalQuestionNo": 94,
+    "category": "1~44과",
+    "unit": "19과 세상의 빛과 소금",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "에베소서 5:9",
+    "question": "에베소서 5장 9절에서 바울이 밝힌 '빛의 열매' 세 가지에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "착함",
+      "의로움",
+      "진실함",
+      "화평함"
+    ],
+    "answerIndex": 3,
+    "explanation": "에베소서 5:9 — '빛의 열매는 모든 착함과 의로움과 진실함에 있느니라'"
+  },
+  {
+    "id": "q085",
+    "origin": "modified",
+    "originalQuestionNo": 95,
+    "category": "1~44과",
+    "unit": "19과 세상의 빛과 소금",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "마태복음 5:16",
+    "question": "마태복음 5장 16절에서 사람들이 그리스도인의 무엇을 보고 하늘에 계신 아버지께 영광을 돌리게 하라고 하셨나요?",
+    "choices": [
+      "선한 언어",
+      "착한 행실",
+      "뜨거운 기도",
+      "많은 헌금"
+    ],
+    "answerIndex": 1,
+    "explanation": "마태복음 5:16 — '이같이 너희 빛이 사람 앞에 비치게 하여 그들로 너희 착한 행실을 보고 하늘에 계신 너희 아버지께 영광을 돌리게 하라'"
+  },
+  {
+    "id": "q086",
+    "origin": "modified",
+    "originalQuestionNo": 91,
+    "category": "1~44과",
+    "unit": "19과 세상의 빛과 소금",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "마태복음 5:13",
+    "question": "마태복음 5장 13절에서 소금이 만일 그 맛을 잃으면 결국 어떻게 된다고 예수께서 말씀하셨나요?",
+    "choices": [
+      "아무 쓸 데 없어 다만 밖에 버려져 사람에게 밟힐 뿐이다",
+      "햇볕에 말려 다시 맛을 회복시킨다",
+      "창고에 보관하였다가 겨울에 쓴다",
+      "물과 섞어 밭에 거름으로 뿌린다"
+    ],
+    "answerIndex": 0,
+    "explanation": "마태복음 5:13 — '후에는 아무 쓸 데 없어 다만 밖에 버려져 사람에게 밟힐 뿐이니라'"
+  },
+  {
+    "id": "q087",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "19과 세상의 빛과 소금",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "마태복음 5:15",
+    "question": "마태복음 5장 15절에서 사람이 등불을 켜서 어디 아래에 두지 아니하고 등경 위에 둔다고 말씀하셨나요?",
+    "choices": [
+      "말 아래",
+      "상자 아래",
+      "침상 아래",
+      "식탁 아래"
+    ],
+    "answerIndex": 0,
+    "explanation": "마태복음 5:15 — '사람이 등불을 켜서 말 아래에 두지 아니하고 등경 위에 두나니 이러므로 집 안 모든 사람에게 비치느니라'"
+  },
+  {
+    "id": "q088",
+    "origin": "modified",
+    "originalQuestionNo": 97,
+    "category": "1~44과",
+    "unit": "20과 성경적 세계관과 예배",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "고린도후서 3:13",
+    "question": "모세가 시내산에서 내려온 뒤 자신의 얼굴을 수건으로 가린 이유로 옳은 것은 무엇인가요?",
+    "choices": [
+      "백성들이 모세의 빛난 얼굴을 보고 가까이 나아오기를 두려워했기 때문에",
+      "모세가 산에 오래 있어 얼굴이 수척해졌기 때문에",
+      "이방인들에게 얼굴을 보이지 않으려 했기 때문에",
+      "율법의 두 돌판을 보호하기 위해서"
+    ],
+    "answerIndex": 0,
+    "explanation": "공과 20과(96p) — 백성들이 모세의 빛난 얼굴을 보고 가까이 나아오기를 두려워했기 때문입니다."
+  },
+  {
+    "id": "q089",
+    "origin": "modified",
+    "originalQuestionNo": 98,
+    "category": "1~44과",
+    "unit": "20과 성경적 세계관과 예배",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도후서 3:18",
+    "question": "고린도후서 3장 18절에서 바울이 말한 '거울을 보는 것 같이 주의 영광을 보매'가 뜻하는 의미는 무엇인가요?",
+    "choices": [
+      "우리가 주의 영광을 반영하여 거울과 같이 비추어 낸다는 뜻",
+      "매일 아침 자신을 돌아보며 반성하라는 뜻",
+      "세상의 허상을 거울처럼 깨뜨리라는 뜻",
+      "구약의 율법을 거울처럼 암기하라는 뜻"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도후서 3:18 — 수건을 벗은 얼굴로 주의 영광을 반영하여 거울과 같이 비추어 내며 그와 같은 형상으로 변화됨을 뜻합니다."
+  },
+  {
+    "id": "q090",
+    "origin": "modified",
+    "originalQuestionNo": 100,
+    "category": "1~44과",
+    "unit": "20과 성경적 세계관과 예배",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "고린도후서 3:17-18",
+    "question": "예수 그리스도를 믿는 자들이 받는 복으로 공과 20과에서 설명하지 않은 것은 무엇인가요?",
+    "choices": [
+      "영생의 복을 주신다",
+      "의롭다 하심을 받는다",
+      "예수를 닮아 영화롭게 하신다",
+      "이 땅에서 평생 죄를 전혀 짓지 않게 된다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 20과(97p) — 영생, 의롭다 함, 영화롭게 하심의 복이 주어지나 이 땅에서 죄를 전혀 짓지 않게 된다고 하지 않았습니다."
+  },
+  {
+    "id": "q091",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "20과 성경적 세계관과 예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도후서 3:17",
+    "question": "고린도후서 3장 17절 '주는 영이시니 주의 영이 계신 곳에는 무엇이 있느니라'에서 빈칸에 들어갈 말은 무엇인가요?",
+    "choices": [
+      "자유",
+      "권세",
+      "심판",
+      "부요"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도후서 3:17 — '주는 영이시니 주의 영이 계신 곳에는 자유가 있느니라'"
+  },
+  {
+    "id": "q092",
+    "origin": "modified",
+    "originalQuestionNo": 103,
+    "category": "1~44과",
+    "unit": "21과 우상을 경계하는 참된 예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 115:5-7",
+    "question": "시편 115편 5~7절에 묘사된 우상의 무능함으로 본문 표현과 다르게 서술된 것은 무엇인가요?",
+    "choices": [
+      "발이 있어도 걷지 못한다",
+      "코가 있어도 냄새 맡지 못한다",
+      "목구멍이 있어도 작은 소리조차 내지 못한다",
+      "입이 있어도 음식을 먹지 못한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 115:5 — '입이 있어도 말하지 못하며 눈이 있어도 보지 못하며'라고 기록되어 있습니다. ('먹지 못한다'가 아니라 '말하지 못한다')"
+  },
+  {
+    "id": "q093",
+    "origin": "modified",
+    "originalQuestionNo": 104,
+    "category": "1~44과",
+    "unit": "21과 우상을 경계하는 참된 예배",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "시편 115:8",
+    "question": "시편 115편 8절은 우상을 만드는 자들과 그것을 의지하는 자들의 결말을 어떻게 경고하나요?",
+    "choices": [
+      "다 우상과 같이 된다",
+      "재물을 모두 잃게 된다",
+      "이방 땅으로 쫓겨난다",
+      "이름이 기억되지 않는다"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 115:8 — '우상들을 만드는 자들과 그것을 의지하는 자들이 다 그와 같으리로다'"
+  },
+  {
+    "id": "q094",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "21과 우상을 경계하는 참된 예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "시편 115:4",
+    "question": "시편 115편 4절에서 열방의 우상들은 무엇으로 사람이 손으로 만든 것이라고 기록되어 있나요?",
+    "choices": [
+      "은과 금",
+      "나무와 돌",
+      "놋과 철",
+      "진흙과 뼈"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 115:4 — '그들의 우상들은 은과 금이요 사람이 손으로 만든 것이라'"
+  },
+  {
+    "id": "q095",
+    "origin": "modified",
+    "originalQuestionNo": 105,
+    "category": "1~44과",
+    "unit": "22과 하나님을 향한 반응으로서의 예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "이사야 6:1",
+    "question": "이사야가 성전에서 높이 들린 보좌에 앉으신 주를 본 시점은 언제인가요?",
+    "choices": [
+      "웃시야 왕이 즉위한 해",
+      "웃시야 왕이 죽던 해",
+      "히스기야 왕이 병든 해",
+      "다윗 왕이 법궤를 옮긴 해"
+    ],
+    "answerIndex": 1,
+    "explanation": "이사야 6:1 — '웃시야 왕이 죽던 해에 내가 본즉 주께서 높이 들린 보좌에 앉으셨는데'"
+  },
+  {
+    "id": "q096",
+    "origin": "modified",
+    "originalQuestionNo": 108,
+    "category": "1~44과",
+    "unit": "22과 하나님을 향한 반응으로서의 예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "이사야 6:3",
+    "question": "이사야 6장 3절에서 스랍들이 서로 불러 찬양한 노래에 포함되지 않은 구절은 무엇인가요?",
+    "choices": [
+      "거룩하다 거룩하다 거룩하다",
+      "만군의 여호와여",
+      "그의 영광이 온 땅에 충만하도다",
+      "높이 들린 보좌 위에 앉으신 하나님이여"
+    ],
+    "answerIndex": 3,
+    "explanation": "이사야 6:3 — '거룩하다 거룩하다 거룩하다 만군의 여호와여 그의 영광이 온 땅에 충만하도다'"
+  },
+  {
+    "id": "q097",
+    "origin": "modified",
+    "originalQuestionNo": 110,
+    "category": "1~44과",
+    "unit": "22과 하나님을 향한 반응으로서의 예배",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "이사야 6:8",
+    "question": "주께서 '내가 누구를 보내며 누가 우리를 위하여 갈꼬' 하실 때 이사야가 드린 응답은 무엇인가요?",
+    "choices": [
+      "내가 여기 있나이다 나를 보내소서",
+      "나는 입술이 부정한 자이오니 다른 이를 보내소서",
+      "내가 가겠나이다 내게 큰 능력을 주소서",
+      "주의 영광을 먼저 백성에게 보이소서"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 6:8 — '그 때에 내가 이르되 내가 여기 있나이다 나를 보내소서 하였더니'"
+  },
+  {
+    "id": "q098",
+    "origin": "modified",
+    "originalQuestionNo": 107,
+    "category": "1~44과",
+    "unit": "22과 하나님을 향한 반응으로서의 예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "이사야 6:6-7",
+    "question": "이사야가 죄를 고백했을 때 스랍 중 하나가 부젓가락으로 제단에서 집어 와 그의 입술에 대어 죄 사함을 선포한 것은 무엇인가요?",
+    "choices": [
+      "핀 숯",
+      "향로",
+      "감람유",
+      "정결한 물"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 6:6-7 — 스랍이 부젓가락으로 제단에서 집은 바 핀 숯을 손에 가지고 날아와 이사야의 입술에 대었습니다."
+  },
+  {
+    "id": "q099",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "22과 하나님을 향한 반응으로서의 예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "이사야 6:2",
+    "question": "이사야 6장 2절에서 여섯 날개를 가진 스랍들이 각각의 날개 둘로 행한 동작을 바르게 설명한 것은 무엇인가요?",
+    "choices": [
+      "둘로는 얼굴을 가리고, 둘로는 발을 가리고, 둘로는 날았다",
+      "둘로는 귀를 가리고, 둘로는 손을 가리고, 둘로는 날았다",
+      "둘로는 보좌를 가리고, 둘로는 얼굴을 가리고, 둘로는 날았다",
+      "둘로는 성전을 덮고, 둘로는 발을 가리고, 둘로는 날았다"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 6:2 — '각기 여섯 날개가 있어 그 둘로는 자기의 얼굴을 가리었고 그 둘로는 자기의 발을 가리었고 그 둘로는 날며'"
+  },
+  {
+    "id": "q100",
+    "origin": "modified",
+    "originalQuestionNo": 111,
+    "category": "1~44과",
+    "unit": "23과 자연주의",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "창세기 1:1-3, 요한복음 1:3",
+    "question": "세상의 시작이 하나님의 창조로부터 비롯되었음을 직접 증언하는 성경 구절로 공과 23과에서 들지 않은 것은 무엇인가요?",
+    "choices": [
+      "창세기 1장 3절",
+      "요한복음 1장 3절",
+      "골로새서 1장 16절",
+      "로마서 1장 21절"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 23과(108p) — 창 1:3, 요 1:3, 골 1:16은 하나님의 창조를 말하며 로마서 1:21은 해당하지 않습니다."
+  },
+  {
+    "id": "q101",
+    "origin": "modified",
+    "originalQuestionNo": 113,
+    "category": "1~44과",
+    "unit": "23과 자연주의",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "창세기 1:1-5",
+    "question": "성경이 가르치는 천지 창조에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "태초에 하나님이 천지를 창조하셨다",
+      "하나님이 말씀으로 창조하셨다",
+      "하나님이 첫째 날 빛을 창조하시고 보시기에 좋았다고 하셨다",
+      "천지 창조는 완성되지 않아 지금도 새로운 종을 계속 창조하신다"
+    ],
+    "answerIndex": 3,
+    "explanation": "창조는 엿새 동안 완성되었으며 현재는 창조하신 세계를 섭리로 보존·통치하십니다."
+  },
+  {
+    "id": "q102",
+    "origin": "modified",
+    "originalQuestionNo": 116,
+    "category": "1~44과",
+    "unit": "23과 자연주의",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "요한복음 1:3",
+    "question": "요한복음 1장 3절 '(   )이 그로 말미암아 지은 바 되었으니 지은 것이 하나도 그가 없이는 된 것이 없느니라'에서 빈칸에 들어갈 말은 무엇인가요?",
+    "choices": [
+      "세상",
+      "만물",
+      "천지",
+      "생명"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한복음 1:3 — '만물이 그로 말미암아 지은 바 되었으니 지은 것이 하나도 그가 없이는 된 것이 없느니라'"
+  },
+  {
+    "id": "q103",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "23과 자연주의",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "창세기 1:2",
+    "question": "창세기 1장 2절에서 땅이 혼돈하고 공허하며 흑암이 깊음 위에 있을 때 '하나님의 영'은 어디 위에 운행하셨다고 기록되어 있나요?",
+    "choices": [
+      "수면 위",
+      "산 위",
+      "구름 위",
+      "궁창 위"
+    ],
+    "answerIndex": 0,
+    "explanation": "창세기 1:2 — '하나님의 영은 수면 위에 운행하시니라'"
+  },
+  {
+    "id": "q104",
+    "origin": "modified",
+    "originalQuestionNo": 118,
+    "category": "1~44과",
+    "unit": "24과 상대주의",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "디모데후서 4:3",
+    "question": "디모데후서 4장 3절에서 말세에 사람들이 바른 교훈을 견디지 못하는 근본 이유는 무엇인가요?",
+    "choices": [
+      "바른 교훈이 자신의 욕망과 충돌하기 때문에",
+      "교훈을 가르칠 스승이 없기 때문에",
+      "공동체에 실질적 유익이 없기 때문에",
+      "미래를 예측할 수 없기 때문에"
+    ],
+    "answerIndex": 0,
+    "explanation": "공과 24과(114p) — 진리의 바른 교훈이 자신의 사욕(욕망)과 충돌하기 때문에 견디지 못합니다."
+  },
+  {
+    "id": "q105",
+    "origin": "modified",
+    "originalQuestionNo": 120,
+    "category": "1~44과",
+    "unit": "24과 상대주의",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "디모데후서 4:4",
+    "question": "사람들이 진리에서 귀를 돌이켜 허탄한 이야기를 따르는 이유로 공과 24과가 지적하는 것은 무엇인가요?",
+    "choices": [
+      "미래의 계획을 세울 수 있기 때문에",
+      "마음에 부담 없이 편하게 들을 수 있기 때문에",
+      "반드시 이루어질 예언이기 때문에",
+      "역사적 근거가 명확하기 때문에"
+    ],
+    "answerIndex": 1,
+    "explanation": "공과 24과(115p) — 허탄한 이야기는 진리처럼 회개나 순종을 요구하지 않아 부담 없이 들을 수 있기 때문입니다."
+  },
+  {
+    "id": "q106",
+    "origin": "modified",
+    "originalQuestionNo": 121,
+    "category": "1~44과",
+    "unit": "24과 상대주의",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "사사기 21:25",
+    "question": "사사기 21장 25절은 '그 때에 이스라엘에 왕이 없으므로' 사람들이 어떻게 행하였다고 기록하나요?",
+    "choices": [
+      "각기 자기의 소견에 옳은 대로 행하였다",
+      "제사장의 명령대로만 행하였다",
+      "지파 장로들의 합의대로 행하였다",
+      "모세의 율법만을 따라 행하였다"
+    ],
+    "answerIndex": 0,
+    "explanation": "사사기 21:25 — '그 때에 이스라엘에 왕이 없으므로 사람이 각기 자기의 소견에 옳은 대로 행하였더라'"
+  },
+  {
+    "id": "q107",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "24과 상대주의",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "요한복음 14:6",
+    "question": "상대주의를 반박하는 절대 진리의 말씀인 요한복음 14장 6절에서 예수께서 자신을 선언하신 세 가지는 무엇인가요?",
+    "choices": [
+      "길이요 진리요 생명이니",
+      "빛이요 소금이요 생명이니",
+      "알파요 오메가요 시작이니",
+      "선한 목자요 문이요 진리니"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 14:6 — '예수께서 이르시되 내가 곧 길이요 진리요 생명이니 나로 말미암지 않고는 아버지께로 올 자가 없느니라'"
+  },
+  {
+    "id": "q108",
+    "origin": "modified",
+    "originalQuestionNo": 122,
+    "category": "1~44과",
+    "unit": "25과 개인주의",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 10:31-32",
+    "question": "선한 사마리아인의 비유에서 강도 만나 거의 죽게 된 사람을 보고도 그냥 지나쳐 간 두 사람은 누구인가요?",
+    "choices": [
+      "서기관과 바리새인",
+      "제사장과 레위인",
+      "제사장과 바리새인",
+      "율법사와 레위인"
+    ],
+    "answerIndex": 1,
+    "explanation": "누가복음 10:31-32 — 한 제사장과 또 이와 같이 한 레위인이 그를 보고 피하여 지나갔습니다."
+  },
+  {
+    "id": "q109",
+    "origin": "modified",
+    "originalQuestionNo": 127,
+    "category": "1~44과",
+    "unit": "25과 개인주의",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "누가복음 10:34-35",
+    "question": "선한 사마리아인이 강도 만난 사람을 위해 행한 일에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "기름과 포도주를 상처에 붓고 싸매어 주었다",
+      "자기 짐승에 태워 주막으로 데리고 가서 돌보았다",
+      "주막 주인에게 비용을 주며 돌보아 달라고 부탁했다",
+      "치료가 끝난 뒤 자기 집으로 데려가 함께 살았다"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 10:34-35 — 사마리아인은 주막으로 데리고 가서 돌보며 데나리온 둘을 주막 주인에게 내어 주었습니다."
+  },
+  {
+    "id": "q110",
+    "origin": "modified",
+    "originalQuestionNo": 129,
+    "category": "1~44과",
+    "unit": "25과 개인주의",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "갈라디아서 6:2",
+    "question": "갈라디아서 6장 2절에서 바울은 무엇을 서로 지라고 하며 그리스도의 법을 성취하라고 권면하나요?",
+    "choices": [
+      "짐",
+      "십자가",
+      "약점",
+      "수고"
+    ],
+    "answerIndex": 0,
+    "explanation": "갈라디아서 6:2 — '너희가 짐을 서로 지라 그리하여 그리스도의 법을 성취하라'"
+  },
+  {
+    "id": "q111",
+    "origin": "modified",
+    "originalQuestionNo": 124,
+    "category": "1~44과",
+    "unit": "25과 개인주의",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 10:36-37",
+    "question": "선한 사마리아인의 비유에서 예수님과 율법교사가 결론지은 '강도 만난 자의 참된 이웃'은 누구인가요?",
+    "choices": [
+      "자비를 베푼 자",
+      "같은 동족인 자",
+      "율법에 능통한 자",
+      "가장 가까이 사는 자"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 10:37 — '이르되 자비를 베푼 자니이다 예수께서 이르시되 가서 너도 이와 같이 하라 하시니라'"
+  },
+  {
+    "id": "q112",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "25과 개인주의",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 10:30, 35",
+    "question": "선한 사마리아인의 비유에서 강도 만난 사람이 내려가던 길과 사마리아인이 주막 주인에게 내어 준 금액이 바르게 짝지어진 것은 무엇인가요?",
+    "choices": [
+      "예루살렘에서 여리고로 · 데나리온 둘",
+      "여리고에서 예루살렘으로 · 데나리온 셋",
+      "예루살렘에서 베들레헴으로 · 데나리온 둘",
+      "갈릴리에서 사마리아로 · 데나리온 하나"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 10:30, 35 — 어떤 사람이 예루살렘에서 여리고로 내려가다가 강도를 만났고, 사마리아인은 주막 주인에게 데나리온 둘을 내어 주었습니다."
+  },
+  {
+    "id": "q113",
+    "origin": "modified",
+    "originalQuestionNo": 132,
+    "category": "1~44과",
+    "unit": "26과 소비주의",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "디모데전서 6:10",
+    "question": "디모데전서 6장 10절에서 '일만 악의 뿌리'가 된다고 경고하는 것은 무엇을 사랑함인가요?",
+    "choices": [
+      "돈",
+      "권세",
+      "명예",
+      "쾌락"
+    ],
+    "answerIndex": 0,
+    "explanation": "디모데전서 6:10 — '돈을 사랑함이 일만 악의 뿌리가 되나니'"
+  },
+  {
+    "id": "q114",
+    "origin": "modified",
+    "originalQuestionNo": 134,
+    "category": "1~44과",
+    "unit": "26과 소비주의",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "마태복음 6:20, 33",
+    "question": "마태복음 6장 33절을 근거로 볼 때, '보물을 하늘에 쌓아 두는 삶'의 핵심 의미는 무엇인가요?",
+    "choices": [
+      "사람들에게 칭찬받을 선행을 드러내는 삶",
+      "그의 나라와 그의 의를 먼저 구하는 삶",
+      "재물을 모두 버리고 세상과 단절하는 삶",
+      "땅에서 많은 재산을 모아 교회에 바치는 삶"
+    ],
+    "answerIndex": 1,
+    "explanation": "공과 26과(122p) — 마태복음 6:33에 따라 하나님의 나라와 의를 구하는 삶이 하늘에 보물을 쌓는 삶입니다."
+  },
+  {
+    "id": "q115",
+    "origin": "modified",
+    "originalQuestionNo": 136,
+    "category": "1~44과",
+    "unit": "26과 소비주의",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "마태복음 6:24",
+    "question": "예수께서 하나님과 재물을 겸하여 섬길 수 없다고 말씀하신 근본 이유는 무엇인가요?",
+    "choices": [
+      "재물은 죄악으로만 만들어지기 때문에",
+      "사람은 오직 한 주인만을 진정으로 섬길 수 있기 때문에",
+      "재물을 가진 자는 예배를 드릴 수 없기 때문에",
+      "하나님은 가난한 자만 사랑하시기 때문에"
+    ],
+    "answerIndex": 1,
+    "explanation": "마태복음 6:24 — '한 사람이 두 주인을 섬기지 못할 것이니... 너희가 하나님과 재물을 겸하여 섬기지 못하느니라'"
+  },
+  {
+    "id": "q116",
+    "origin": "modified",
+    "originalQuestionNo": 135,
+    "category": "1~44과",
+    "unit": "26과 소비주의",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "마태복음 25:40",
+    "question": "마태복음 25장 40절에서 예수께서 누구에게 한 것이 곧 내게(주님께) 한 것이라고 말씀하셨나요?",
+    "choices": [
+      "내 형제 중에 지극히 작은 자 하나",
+      "성전에서 봉사하는 제사장",
+      "많은 재물을 바친 부자",
+      "율법을 가르치는 서기관"
+    ],
+    "answerIndex": 0,
+    "explanation": "마태복음 25:40 — '너희가 여기 내 형제 중에 지극히 작은 자 하나에게 한 것이 곧 내게 한 것이니라'"
+  },
+  {
+    "id": "q117",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "26과 소비주의",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "전도서 5:10",
+    "question": "전도서 5장 10절에서 '은을 사랑하는 자는 은으로 만족하지 못하고, 풍요를 사랑하는 자는 무엇으로 만족하지 아니한다'고 했나요?",
+    "choices": [
+      "소득",
+      "재산",
+      "명예",
+      "지혜"
+    ],
+    "answerIndex": 0,
+    "explanation": "전도서 5:10 — '은을 사랑하는 자는 은으로 만족하지 못하고 풍요를 사랑하는 자는 소득으로 만족하지 아니하나니 이것도 헛되도다'"
+  },
+  {
+    "id": "q118",
+    "origin": "modified",
+    "originalQuestionNo": 137,
+    "category": "1~44과",
+    "unit": "27과 생명존중과 출산",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "예레미야 1:5",
+    "question": "예레미야 1장 5절에 따르면 하나님은 언제부터 우리를 알고 구별하셨다고 말씀하나요?",
+    "choices": [
+      "모태에 짓기 전(태어나기 전)부터",
+      "세례를 받을 때부터",
+      "말씀을 깨달을 때부터",
+      "태어난 직후부터"
+    ],
+    "answerIndex": 0,
+    "explanation": "예레미야 1:5 — '내가 너를 모태에 짓기 전에 너를 알았고 네가 배에서 나오기 전에 너를 성별하였고'"
+  },
+  {
+    "id": "q119",
+    "origin": "modified",
+    "originalQuestionNo": 138,
+    "category": "1~44과",
+    "unit": "27과 생명존중과 출산",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "시편 139:13",
+    "question": "시편 139편 13절에서 다윗은 하나님께서 어디에서 자신을 만드셨다고 고백하나요?",
+    "choices": [
+      "나의 모태에서",
+      "성전 뜰에서",
+      "광야의 시내에서",
+      "하늘의 보좌에서"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 139:13 — '주께서 내 내장을 지으시며 나의 모태에서 나를 만드셨나이다'"
+  },
+  {
+    "id": "q120",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "27과 생명존중과 출산",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 139:16",
+    "question": "시편 139편 16절에서 '내 형질이 이루어지기 전에 주의 눈이 보셨으며 나를 위하여 정한 날이 하루도 되기 전에' 어디에 다 기록되었다고 했나요?",
+    "choices": [
+      "생명의 두루마리",
+      "주의 책",
+      "하늘의 돌판",
+      "언약의 궤"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 139:16 — '나를 위하여 정한 날이 하루도 되기 전에 주의 책에 다 기록이 되었나이다'"
+  },
+  {
+    "id": "q121",
+    "origin": "modified",
+    "originalQuestionNo": 141,
+    "category": "1~44과",
+    "unit": "28과 자살",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "사무엘상 31:3-4",
+    "question": "블레셋과의 전쟁에서 중상을 입고 포로가 될 위기에 처하자 자기 칼 위에 엎드러져 스스로 목숨을 끊은 왕은 누구인가요?",
+    "choices": [
+      "아합 왕",
+      "사울 왕",
+      "여로보암 왕",
+      "시드기야 왕"
+    ],
+    "answerIndex": 1,
+    "explanation": "사무엘상 31:4 — 사울은 무기를 든 자가 거부하자 자기의 칼을 뽑아서 그 위에 엎드러졌습니다."
+  },
+  {
+    "id": "q122",
+    "origin": "modified",
+    "originalQuestionNo": 143,
+    "category": "1~44과",
+    "unit": "28과 자살",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "사무엘상 15장",
+    "question": "사울 왕이 하나님의 명령에 불순종하여 진멸하지 않고 좋은 것을 남긴 죄를 범했던 민족은 어디인가요?",
+    "choices": [
+      "암몬",
+      "모압",
+      "블레셋",
+      "아말렉"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 28과(130p) — 사울은 아말렉을 진멸하라는 하나님의 명령에 순종하지 않아 버림받았습니다."
+  },
+  {
+    "id": "q123",
+    "origin": "modified",
+    "originalQuestionNo": 146,
+    "category": "1~44과",
+    "unit": "28과 자살",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "예레미야 29:11",
+    "question": "예레미야 29장 11절에서 하나님께서 우리를 향해 품으신 생각과 약속에 포함되지 않은 단어는 무엇인가요?",
+    "choices": [
+      "평안",
+      "미래",
+      "희망",
+      "지혜"
+    ],
+    "answerIndex": 3,
+    "explanation": "예레미야 29:11 — '너희를 향한 나의 생각을 내가 아나니 평안이요 재앙이 아니니라 너희에게 미래와 희망을 주는 것이니라'"
+  },
+  {
+    "id": "q124",
+    "origin": "modified",
+    "originalQuestionNo": 144,
+    "category": "1~44과",
+    "unit": "28과 자살",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "출애굽기 20:13",
+    "question": "십계명 중에서 하나님의 형상인 모든 생명을 소중히 여기라는 뜻을 담은 계명은 무엇인가요?",
+    "choices": [
+      "살인하지 말라",
+      "간음하지 말라",
+      "도둑질하지 말라",
+      "거짓 증거하지 말라"
+    ],
+    "answerIndex": 0,
+    "explanation": "십계명 제6계명 '살인하지 말라'는 타인뿐 아니라 자신의 생명도 소중히 지키라는 명령입니다."
+  },
+  {
+    "id": "q125",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "28과 자살",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "사무엘상 31:5",
+    "question": "사무엘상 31장 5절에서 사울 왕이 스스로 목숨을 끊은 직후, 그의 '무기를 든 자'는 어떻게 행동했나요?",
+    "choices": [
+      "자기도 자기 칼 위에 엎드러져 사울과 함께 죽었다",
+      "다윗에게 달려가 사울의 죽음을 알렸다",
+      "블레셋 진영으로 도망쳐 항복했다",
+      "사울의 시신을 숨기고 밤중에 철수했다"
+    ],
+    "answerIndex": 0,
+    "explanation": "사무엘상 31:5 — '무기를 든 자가 사울이 죽음을 보고 자기도 자기 칼 위에 엎드러져 그와 함께 죽으니라'"
+  },
+  {
+    "id": "q126",
+    "origin": "modified",
+    "originalQuestionNo": 148,
+    "category": "1~44과",
+    "unit": "29과 죽음, 영원의 시작",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "전도서 3:1-11",
+    "question": "성경이 가르치는 '죽음'에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "죽음은 죄의 결과로 찾아왔다",
+      "죽음도 하나님의 주권 아래 있다",
+      "하나님은 성도의 죽음을 귀하게 여기신다",
+      "죽음은 영육 간에 모든 존재가 완전히 소멸되는 끝이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 29과(132p) — 성경에서 죽음은 모든 것의 소멸이 아니라 영원으로 들어가는 관문입니다."
+  },
+  {
+    "id": "q127",
+    "origin": "modified",
+    "originalQuestionNo": 149,
+    "category": "1~44과",
+    "unit": "29과 죽음, 영원의 시작",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "전도서 3:11",
+    "question": "전도서 3장 11절에서 하나님이 모든 것을 때를 따라 아름답게 하시고 사람들에게 특별히 주신 마음은 무엇인가요?",
+    "choices": [
+      "영원을 사모하는 마음",
+      "세상을 정복하는 마음",
+      "지혜를 탐구하는 마음",
+      "이웃을 동정하는 마음"
+    ],
+    "answerIndex": 0,
+    "explanation": "전도서 3:11 — '하나님이 모든 것을 지으시되 때를 따라 아름답게 하셨고 또 사람들에게는 영원을 사모하는 마음을 주셨느니라'"
+  },
+  {
+    "id": "q128",
+    "origin": "modified",
+    "originalQuestionNo": 152,
+    "category": "1~44과",
+    "unit": "29과 죽음, 영원의 시작",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "전도서 3:2",
+    "question": "전도서 3장 2~8절에 열거된 28가지 '때' 중에서 가장 첫 번째로 언급된 짝은 무엇인가요?",
+    "choices": [
+      "날 때가 있고 죽을 때가 있으며",
+      "심을 때가 있고 뽑을 때가 있으며",
+      "울 때가 있고 웃을 때가 있으며",
+      "사랑할 때가 있고 미워할 때가 있으며"
+    ],
+    "answerIndex": 0,
+    "explanation": "전도서 3:2 — '날 때가 있고 죽을 때가 있으며 심을 때가 있고 심은 것을 뽑을 때가 있으며'"
+  },
+  {
+    "id": "q129",
+    "origin": "modified",
+    "originalQuestionNo": 151,
+    "category": "1~44과",
+    "unit": "29과 죽음, 영원의 시작",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "빌립보서 1:21",
+    "question": "빌립보서 1장 21절 '이는 내게 사는 것이 그리스도니' 다음에서 바울이 무엇도 유익하다고 고백했나요?",
+    "choices": [
+      "죽는 것",
+      "고난받는 것",
+      "가난한 것",
+      "갇히는 것"
+    ],
+    "answerIndex": 0,
+    "explanation": "빌립보서 1:21 — '이는 내게 사는 것이 그리스도니 죽는 것도 유익함이라'"
+  },
+  {
+    "id": "q130",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "29과 죽음, 영원의 시작",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "전도서 3:11",
+    "question": "전도서 3장 11절 후반부에서 하나님이 하시는 일의 시종을 사람으로 어떻게 할 수 없게 하셨다고 기록되어 있나요?",
+    "choices": [
+      "측량할 수 없게",
+      "기록할 수 없게",
+      "기억할 수 없게",
+      "변경할 수 없게"
+    ],
+    "answerIndex": 0,
+    "explanation": "전도서 3:11 — '그러나 하나님이 하시는 일의 시종을 사람으로 측량할 수 없게 하셨도다'"
+  },
+  {
+    "id": "q131",
+    "origin": "modified",
+    "originalQuestionNo": 155,
+    "category": "1~44과",
+    "unit": "30과 죽음 이후",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "누가복음 16:27-29",
+    "question": "부자가 자기 형제들을 위해 나사로를 아버지의 집에 보내 달라고 부탁했을 때 아브라함이 거절하며 한 대답은 무엇인가요?",
+    "choices": [
+      "그들에게 모세와 선지자들이 있으니 그들에게 들을지니라",
+      "그들에게 성전과 제사장이 있으니 그들에게 물으리라",
+      "이미 기한이 지났으니 아무도 도울 수 없느니라",
+      "천사를 보내어 꿈으로 알릴 것이니 염려하지 말라"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 16:29 — '아브라함이 이르되 그들에게 모세와 선지자들이 있으니 그들에게 들을지니라'"
+  },
+  {
+    "id": "q132",
+    "origin": "modified",
+    "originalQuestionNo": 157,
+    "category": "1~44과",
+    "unit": "30과 죽음 이후",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "누가복음 16:26",
+    "question": "부자와 거지 나사로의 비유에 나오는 '큰 구렁텅이'에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "죽음 이후 확정된 운명은 바꿀 수 없음을 상징한다",
+      "돌이킬 수 없고 건널 수 없는 하나님의 영원한 심판을 뜻한다",
+      "천국과 음부 사이에서 서로 오갈 수 없도록 놓여 있다",
+      "음부와 천국으로 나뉘기 전 현세의 시련을 상징한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 16:26 — 큰 구렁텅이는 죽음 이후 천국과 음부 사이에 놓여 건널 수 없는 영원한 단절과 심판을 상징합니다."
+  },
+  {
+    "id": "q133",
+    "origin": "modified",
+    "originalQuestionNo": 158,
+    "category": "1~44과",
+    "unit": "30과 죽음 이후",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "요한복음 11:25",
+    "question": "'예수께서 이르시되 나는 부활이요 생명이니 나를 믿는 자는 죽어도 살겠고'라는 말씀이 기록된 성경 구절은 어디인가요?",
+    "choices": [
+      "요한복음 11장 15절",
+      "요한복음 11장 25절",
+      "요한복음 12장 15절",
+      "요한복음 12장 25절"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한복음 11:25 — 부활과 생명이신 예수님을 믿는 자의 영원한 생명을 선포한 외울말씀입니다."
+  },
+  {
+    "id": "q134",
+    "origin": "modified",
+    "originalQuestionNo": 153,
+    "category": "1~44과",
+    "unit": "30과 죽음 이후",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 16:22",
+    "question": "누가복음 16장에서 죽은 거지 나사로가 천사들에게 받들려 들어가 안긴 곳은 누구의 품인가요?",
+    "choices": [
+      "아브라함의 품",
+      "모세의 품",
+      "다윗의 품",
+      "엘리야의 품"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 16:22 — '이에 그 거지가 죽어 천사들에게 받들려 아브라함의 품에 들어가고'"
+  },
+  {
+    "id": "q135",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "30과 죽음 이후",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 16:28",
+    "question": "누가복음 16장 28절에서 음부에 내려간 부자가 고통받는 곳에 오지 않게 증언해 달라고 부탁한 자기 집의 형제는 모두 몇 명이었나요?",
+    "choices": [
+      "세 명",
+      "네 명",
+      "다섯 명",
+      "일곱 명"
+    ],
+    "answerIndex": 2,
+    "explanation": "누가복음 16:28 — '내 형제 다섯이 있으니 그들에게 증언하게 하여 그들로 이 고통 받는 곳에 오지 않게 하소서'"
+  },
+  {
+    "id": "q136",
+    "origin": "modified",
+    "originalQuestionNo": 160,
+    "category": "1~44과",
+    "unit": "31과 생태계와 환경 돌봄",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "요한계시록 11:18",
+    "question": "요한계시록 11장 18절에서 하나님은 '땅을 망하게 하는 자들'에게 어떤 심판을 내리신다고 경고하시나요?",
+    "choices": [
+      "가난하게 하신다",
+      "멸망시키신다",
+      "쫓아내신다",
+      "병들게 하신다"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한계시록 11:18 — '또 땅을 망하게 하는 자들을 멸망시키실 때로소이다'"
+  },
+  {
+    "id": "q137",
+    "origin": "modified",
+    "originalQuestionNo": 163,
+    "category": "1~44과",
+    "unit": "31과 생태계와 환경 돌봄",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "로마서 8:18-22",
+    "question": "로마서 8장 18~22절이 말씀하는 피조 세계에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "피조 세계는 인간의 죄악으로 인해 탄식하며 고난을 당한다",
+      "피조물은 하나님의 자녀들이 나타나는 구속과 회복을 고대한다",
+      "현재의 고난은 장차 우리에게 나타날 영광과 비교할 수 없다",
+      "모든 피조물은 영원토록 썩어짐의 종노릇에서 해방될 수 없다"
+    ],
+    "answerIndex": 3,
+    "explanation": "로마서 8:21 — '피조물도 썩어짐의 종 노릇 한 데서 해방되어 하나님의 자녀들의 영광의 자유에 이르는 것이니라'"
+  },
+  {
+    "id": "q138",
+    "origin": "modified",
+    "originalQuestionNo": 161,
+    "category": "1~44과",
+    "unit": "31과 생태계와 환경 돌봄",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "예레미야 12:4",
+    "question": "예레미야 12장 4절에서 땅이 슬퍼하고 채소가 마르며 짐승과 새들이 멸절하게 된 근본 원인으로 밝힌 것은 무엇인가요?",
+    "choices": [
+      "땅 주민의 악함(인간의 죄)",
+      "단순한 기후 변화",
+      "땅의 면적이 좁아서",
+      "짐승의 수가 지나치게 많아서"
+    ],
+    "answerIndex": 0,
+    "explanation": "예레미야 12:4 — '이는 이 땅 주민이 악하여 스스로 말하기를 그가 우리의 나중 일을 보지 못하리라 함이니이다'"
+  },
+  {
+    "id": "q139",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "31과 생태계와 환경 돌봄",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "시편 139:8-10",
+    "question": "시편 139편 8~9절에서 시인이 하나님의 편재하심(무소부재)을 노래하며 언급한 장소가 아닌 것은 무엇인가요?",
+    "choices": [
+      "하늘",
+      "스올",
+      "바다 끝",
+      "광야의 동굴"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 139:8-9 — 하늘에 올라갈지라도, 스올에 자리를 펼지라도, 새벽 날개를 치며 바다 끝에 가서 거주할지라도 주께서 거기 계십니다."
+  },
+  {
+    "id": "q140",
+    "origin": "modified",
+    "originalQuestionNo": 166,
+    "category": "1~44과",
+    "unit": "32과 미디어 환경",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "야고보서 1:5",
+    "question": "야고보서 1장 5절에서 성도가 지혜가 부족할 때 하나님께 담대히 구해야 하는 근거로 제시된 하나님의 성품은 무엇인가요?",
+    "choices": [
+      "모든 사람에게 후히 주시고 꾸짖지 아니하시는 성품",
+      "인간을 창조하신 절대 권능의 성품",
+      "죄인을 엄격히 심판하시는 공의의 성품",
+      "이스라엘을 택하신 언약의 성품"
+    ],
+    "answerIndex": 0,
+    "explanation": "야고보서 1:5 — '너희 중에 누구든지 지혜가 부족하거든 모든 사람에게 후히 주시고 꾸짖지 아니하시는 하나님께 구하라 그리하면 주시리라'"
+  },
+  {
+    "id": "q141",
+    "origin": "modified",
+    "originalQuestionNo": 168,
+    "category": "1~44과",
+    "unit": "32과 미디어 환경",
+    "sourceType": "외울말씀",
+    "difficulty": "killer",
+    "verse": "데살로니가전서 5:21",
+    "question": "데살로니가전서 5장 21절 '범사에 헤아려 좋은 것을 취하고'라는 말씀에 들어 있지 않은 표현은 무엇인가요?",
+    "choices": [
+      "범사에",
+      "헤아려",
+      "취하고",
+      "것들을"
+    ],
+    "answerIndex": 3,
+    "explanation": "데살로니가전서 5:21 — '범사에 헤아려 좋은 것을 취하고' ('것들을'이 아니라 '것을'입니다.)"
+  },
+  {
+    "id": "q142",
+    "origin": "modified",
+    "originalQuestionNo": 164,
+    "category": "1~44과",
+    "unit": "32과 미디어 환경",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "야고보서 1:5",
+    "question": "야고보가 시련과 시험, 그리고 수많은 정보가 넘치는 세상 속에서 성도에게 꼭 필요하다고 강조한 것은 무엇인가요?",
+    "choices": [
+      "지혜",
+      "재산",
+      "건강",
+      "권세"
+    ],
+    "answerIndex": 0,
+    "explanation": "야고보서 1:5 — 성도는 분별력을 위해 하나님께 지혜를 구해야 합니다."
+  },
+  {
+    "id": "q143",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "32과 미디어 환경",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "시편 34:10",
+    "question": "시편 34편 10절에서 여호와를 찾는 자에게는 어떤 복이 있다고 약속하나요?",
+    "choices": [
+      "모든 좋은 것에 부족함이 없으리로다",
+      "모든 원수를 발 아래 굴복시키시리로다",
+      "세상의 모든 비밀을 알게 하시리로다",
+      "어떠한 환난도 만나지 아니하리로다"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 34:10 — '여호와를 찾는 자는 모든 좋은 것에 부족함이 없으리로다'"
+  },
+  {
+    "id": "q144",
+    "origin": "modified",
+    "originalQuestionNo": 170,
+    "category": "1~44과",
+    "unit": "33과 인공지능",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "골로새서 3:12",
+    "question": "골로새서 3장 12절에서 하나님의 형상을 따라 새롭게 하심을 입은 자가 입어야 할 옷(덕목)으로 직접 열거되지 않은 것은 무엇인가요?",
+    "choices": [
+      "긍휼과 자비",
+      "겸손과 온유",
+      "오래 참음",
+      "열정과 사랑"
+    ],
+    "answerIndex": 3,
+    "explanation": "골로새서 3:12 — 긍휼, 자비, 겸손, 온유, 오래 참음을 옷 입으라 하셨습니다. ('사랑'은 14절에 별도로 나오며, 원본 170번 6지선다 재구성)"
+  },
+  {
+    "id": "q145",
+    "origin": "modified",
+    "originalQuestionNo": 173,
+    "category": "1~44과",
+    "unit": "33과 인공지능",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "시편 8:6",
+    "question": "시편 8편 6절에서 하나님께서 주의 손으로 만드신 만물을 누구의 발 아래 두셨다고 노래하나요?",
+    "choices": [
+      "천사",
+      "사람",
+      "짐승",
+      "선지자"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 8:6 — '주의 손으로 만드신 것을 다스리게 하시고 만물을 그의(사람의) 발 아래 두셨으니'"
+  },
+  {
+    "id": "q146",
+    "origin": "modified",
+    "originalQuestionNo": 174,
+    "category": "1~44과",
+    "unit": "33과 인공지능",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "창세기 1장",
+    "question": "창세기 1장에서 하나님이 세상을 창조하시고 '보시기에 좋았더라'고 말씀하신 절수에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "4절",
+      "10절",
+      "15절",
+      "31절"
+    ],
+    "answerIndex": 2,
+    "explanation": "창세기 1장에서 '보시기에 좋았더라'는 4절, 10절, 12절, 18절, 21절, 25절, 31절에 기록되어 있습니다. (원본 174번 7지선다 재구성)"
+  },
+  {
+    "id": "q147",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "33과 인공지능",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 8:2",
+    "question": "시편 8편 2절에서 하나님이 주의 대적으로 말미암아 원수들과 보복자들을 잠잠하게 하시려고 누구의 입으로 권능을 세우셨다고 노래하나요?",
+    "choices": [
+      "어린 아이들과 젖먹이들의 입",
+      "선지자들과 제사장들의 입",
+      "용사들과 장군들의 입",
+      "장로들과 지혜자들의 입"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 8:2 — '주의 대적으로 말미암아 어린 아이들과 젖먹이들의 입으로 권능을 세우심이여'"
+  },
+  {
+    "id": "q148",
+    "origin": "modified",
+    "originalQuestionNo": 175,
+    "category": "1~44과",
+    "unit": "34과 생명 복제",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "이사야 29:16",
+    "question": "이사야 29장 16절에서 인간의 교만을 경고하며 비유한 '토기장이'와 '진흙'은 각각 누구를 가리키나요?",
+    "choices": [
+      "토기장이: 하나님 · 진흙: 인간",
+      "토기장이: 선지자 · 진흙: 백성",
+      "토기장이: 인간 · 진흙: 피조물",
+      "토기장이: 왕 · 진흙: 신하"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 29:16 — 토기장이는 창조주 하나님, 진흙은 지음을 받은 피조물 인간을 의미합니다."
+  },
+  {
+    "id": "q149",
+    "origin": "modified",
+    "originalQuestionNo": 176,
+    "category": "1~44과",
+    "unit": "34과 생명 복제",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "욥기 33:4",
+    "question": "'하나님의 영이 나를 지으셨고 전능자의 기운이 나를 살리시느니라'(욥 33:4)라고 고백한 인물은 누구인가요?",
+    "choices": [
+      "욥(욥기)",
+      "이삭",
+      "솔로몬",
+      "아브라함"
+    ],
+    "answerIndex": 0,
+    "explanation": "공과 34과(152p) — 욥기 33장 4절에 기록된 생명의 기원에 대한 고백입니다."
+  },
+  {
+    "id": "q150",
+    "origin": "modified",
+    "originalQuestionNo": 179,
+    "category": "1~44과",
+    "unit": "34과 생명 복제",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "시편 36:9",
+    "question": "시편 36편 9절 '진실로 생명의 원천이 주께 있사오니 주의 빛 안에서 우리가 무엇을 보리이다'라고 노래하나요?",
+    "choices": [
+      "땅",
+      "물",
+      "빛",
+      "길"
+    ],
+    "answerIndex": 2,
+    "explanation": "시편 36:9 — '진실로 생명의 원천이 주께 있사오니 주의 빛 안에서 우리가 빛을 보리이다'"
+  },
+  {
+    "id": "q151",
+    "origin": "modified",
+    "originalQuestionNo": 182,
+    "category": "1~44과",
+    "unit": "35과 일과 쉼",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "신명기 5:12-14, 전도서 3:13",
+    "question": "성경이 가르치는 '일과 쉼'에 대한 설명으로 바르지 않은 것은 무엇인가요?",
+    "choices": [
+      "일은 하나님의 일하심에 동참하는 거룩한 부르심이다",
+      "쉼은 하나님 안에서 누리는 안식이다",
+      "일과 쉼은 하나님이 우리에게 주신 선물이다",
+      "일과 쉼의 기준은 오직 나의 계획과 효율성에 따라 정해야 한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 35과(161p) — 일과 쉼은 나의 계획이 아니라 하나님의 명령과 창조 질서 안에서 누리는 선물입니다."
+  },
+  {
+    "id": "q152",
+    "origin": "modified",
+    "originalQuestionNo": 184,
+    "category": "1~44과",
+    "unit": "35과 일과 쉼",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "전도서 3:13",
+    "question": "전도서 3장 13절에서 사람마다 먹고 마시는 것과 수고함으로 낙을 누리는 그것이 무엇이라고 기록되어 있나요?",
+    "choices": [
+      "인간의 지혜",
+      "하나님의 선물",
+      "노력의 대가",
+      "하늘의 상급"
+    ],
+    "answerIndex": 1,
+    "explanation": "전도서 3:13 — '사람마다 먹고 마시는 것과 수고함으로 낙을 누리는 그것이 하나님의 선물인 줄도 또한 알았도다'"
+  },
+  {
+    "id": "q153",
+    "origin": "modified",
+    "originalQuestionNo": 183,
+    "category": "1~44과",
+    "unit": "35과 일과 쉼",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "신명기 5:12",
+    "question": "신명기 5장 12절에서 하나님이 안식일을 어떻게 지키라고 명령하셨나요?",
+    "choices": [
+      "거룩하게",
+      "조용하게",
+      "형편대로",
+      "엄숙하게"
+    ],
+    "answerIndex": 0,
+    "explanation": "신명기 5:12 — '네 하나님 여호와가 네게 명령한 대로 안식일을 지켜 거룩하게 하라'"
+  },
+  {
+    "id": "q154",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "35과 일과 쉼",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "신명기 5:14",
+    "question": "신명기 5장 14절에서 안식일에 아무 일도 하지 않고 함께 안식하게 하라 명하신 대상에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "아들과 딸",
+      "남종과 여종",
+      "소와 나귀와 모든 가축",
+      "성 밖에 사는 이방 왕들"
+    ],
+    "answerIndex": 3,
+    "explanation": "신명기 5:14 — 자녀, 남종·여종, 소·나귀·모든 가축, 그리고 '네 문 안에 유하는 객'까지 함께 안식하도록 명하셨습니다."
+  },
+  {
+    "id": "q155",
+    "origin": "modified",
+    "originalQuestionNo": 185,
+    "category": "1~44과",
+    "unit": "36과 일과 신앙",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "이사야 28장",
+    "question": "공과 36과에서 이사야 28장을 근거로 우리가 일(노동)을 통해 누릴 수 있다고 강조하는 하나님의 속성은 무엇인가요?",
+    "choices": [
+      "희락",
+      "평안",
+      "지혜",
+      "성취감"
+    ],
+    "answerIndex": 2,
+    "explanation": "공과 36과(163p) — 농부에게 파종과 추수의 방법을 가르치시는 하나님처럼, 우리는 일을 통해 하나님의 지혜를 누릴 수 있습니다."
+  },
+  {
+    "id": "q156",
+    "origin": "modified",
+    "originalQuestionNo": 186,
+    "category": "1~44과",
+    "unit": "36과 일과 신앙",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "골로새서 3:22-24",
+    "question": "그리스도인이 직장과 일터에서 가져서는 안 되는 태도는 무엇인가요?",
+    "choices": [
+      "하나님이 주신 사명으로 알고 일한다",
+      "오직 주를 두려워하여 성실한 마음으로 일한다",
+      "하나님의 선하신 뜻을 이 땅에 구현하며 일한다",
+      "사람을 기쁘게 하는 자와 같이 눈가림만 하며 일한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "골로새서 3:22 — '사람을 기쁘게 하는 자와 같이 눈가림만 하지 말고 오직 주를 두려워하여 성실한 마음으로 하라'"
+  },
+  {
+    "id": "q157",
+    "origin": "modified",
+    "originalQuestionNo": 188,
+    "category": "1~44과",
+    "unit": "36과 일과 신앙",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "골로새서 3:23",
+    "question": "골로새서 3장 23절 '무슨 일을 하든지 마음을 다하여 누구에게 하듯 하고 사람에게 하듯 하지 말라'고 하셨나요?",
+    "choices": [
+      "주께 하듯",
+      "부모에게 하듯",
+      "상전에게 하듯",
+      "왕에게 하듯"
+    ],
+    "answerIndex": 0,
+    "explanation": "골로새서 3:23 — '무슨 일을 하든지 마음을 다하여 주께 하듯 하고 사람에게 하듯 하지 말라'"
+  },
+  {
+    "id": "q158",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "36과 일과 신앙",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "골로새서 3:24",
+    "question": "골로새서 3장 24절에서 우리가 주께 하듯 일할 때 '주께 받을 줄 아나니'라고 약속된 상은 무엇인가요?",
+    "choices": [
+      "기업의 상",
+      "의의 면류관",
+      "하늘의 보물",
+      "생명의 관"
+    ],
+    "answerIndex": 0,
+    "explanation": "골로새서 3:24 — '이는 기업의 상을 주께 받을 줄 아나니 너희는 주 그리스도를 섬기느니라'"
+  },
+  {
+    "id": "q159",
+    "origin": "modified",
+    "originalQuestionNo": 189,
+    "category": "1~44과",
+    "unit": "37과 예술과 신앙",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "출애굽기 31:3-5",
+    "question": "하나님의 영이 충만하여 지혜와 총명과 지식과 여러 가지 재주로 성막을 건축한 두 인물은 누구인가요?",
+    "choices": [
+      "아론과 훌",
+      "홉니와 비느하스",
+      "브살렐과 오홀리압",
+      "여호수아와 갈렙"
+    ],
+    "answerIndex": 2,
+    "explanation": "출애굽기 31장 — 하나님께서 브살렐과 오홀리압에게 성령과 예술적 은사를 충만하게 부어 성막을 세우게 하셨습니다."
+  },
+  {
+    "id": "q160",
+    "origin": "modified",
+    "originalQuestionNo": 192,
+    "category": "1~44과",
+    "unit": "37과 예술과 신앙",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 19:3",
+    "question": "시편 19편 3절에서 하늘과 궁창이 하나님의 영광을 선포하는 방식에 대해 직접 언급하지 않은 표현은 무엇인가요?",
+    "choices": [
+      "언어도 없고",
+      "말씀도 없으며",
+      "들리는 소리도 없으나",
+      "형태도 없으나"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 19:3 — '언어도 없고 말씀도 없으며 들리는 소리도 없으나'"
+  },
+  {
+    "id": "q161",
+    "origin": "modified",
+    "originalQuestionNo": 193,
+    "category": "1~44과",
+    "unit": "37과 예술과 신앙",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "출애굽기 31:3",
+    "question": "출애굽기 31장 3절의 성막 건축 은사에 대한 설명으로 잘못된 것은 무엇인가요?",
+    "choices": [
+      "하나님은 브살렐에게 하나님의 영을 충만하게 하셨다",
+      "'지혜'는 사물의 이치를 깨닫고 정확하게 처리하는 능력이다",
+      "'총명'은 사물을 밝게 이해하고 분별하는 능력이다",
+      "하나님은 예술적 재능을 가진 자녀들이 오직 자신을 위해 살기를 원하신다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 37과(166~168p) — 예술적 재능은 자신의 자랑이나 유익이 아니라 하나님의 영광과 사람들을 하나님께 이끌기 위해 사용해야 합니다. (원본 193번 6지선다 재구성)"
+  },
+  {
+    "id": "q162",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "37과 예술과 신앙",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 19:5",
+    "question": "시편 19편 5절에서 하나님이 하늘에 장막을 베푸신 '해'를 비유한 두 가지 모습은 무엇인가요?",
+    "choices": [
+      "신방에서 나오는 신랑 · 그 길을 달리기 기뻐하는 장사",
+      "날개를 편 독수리 · 광야를 달리는 사슴",
+      "성전을 비추는 등불 · 산 위의 등대",
+      "왕좌에 앉은 임금 · 나팔을 부는 파수꾼"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 19:5 — '해는 그의 신방에서 나오는 신랑과 같고 그의 길을 달리기 기뻐하는 장사 같아서'"
+  },
+  {
+    "id": "q163",
+    "origin": "modified",
+    "originalQuestionNo": 194,
+    "category": "1~44과",
+    "unit": "38과 뉴 에이지",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "신명기 18:10-11",
+    "question": "신명기 18장 10~11절에서 가나안 족속들의 가증한 행위로 열거되어 용납하지 말라 하신 자에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "점쟁이나 길흉을 말하는 자",
+      "무당이나 신접자",
+      "박수나 초혼자",
+      "거짓 제사장"
+    ],
+    "answerIndex": 3,
+    "explanation": "신명기 18:10-11 — 점쟁이, 길흉을 말하는 자, 요술하는 자, 무당, 진언자, 신접자, 박수, 초혼자를 용납하지 말라 하셨습니다. (원본 194번 6지선다 재구성)"
+  },
+  {
+    "id": "q164",
+    "origin": "modified",
+    "originalQuestionNo": 197,
+    "category": "1~44과",
+    "unit": "38과 뉴 에이지",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "신명기 18:13",
+    "question": "신명기 18장 13절 '너는 네 하나님 여호와 앞에서 완전하라'의 의미로 바르지 않은 것은 무엇인가요?",
+    "choices": [
+      "'완전하다'는 흠 없는, 순수한, 일관됨을 뜻한다",
+      "하나님 앞에서 진실되고 분열되지 않은 신앙을 말한다",
+      "다른 신이나 세상 풍속에 마음을 빼앗기지 않는 온전한 헌신이다",
+      "평생 단 한 번의 실수나 죄도 없는 도덕적 완벽함을 요구한다"
+    ],
+    "answerIndex": 3,
+    "explanation": "공과 38과(172p) — 여기서 '완전하라'는 도덕적 무결점이 아니라 우상과 혼합주의를 버리고 하나님께만 온전히 헌신하라는 뜻입니다."
+  },
+  {
+    "id": "q165",
+    "origin": "modified",
+    "originalQuestionNo": 196,
+    "category": "1~44과",
+    "unit": "38과 뉴 에이지",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "시편 119:105",
+    "question": "시편 119편 105절에서 '주의 말씀은 내 발에 등이요 내 길에 무엇이니이다'라고 고백하나요?",
+    "choices": [
+      "빛",
+      "안내판",
+      "지팡이",
+      "이정표"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 119:105 — '주의 말씀은 내 발에 등이요 내 길에 빛이니이다'"
+  },
+  {
+    "id": "q166",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "38과 뉴 에이지",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "이사야 45:5",
+    "question": "이사야 45장 5절에서 유일신 하나님을 선포하신 말씀으로 빈칸에 알맞은 것은? '나는 여호와라 나 외에 다른 이가 없나니 (   )'",
+    "choices": [
+      "나 밖에 신이 없느니라",
+      "온 땅이 내 앞에 엎드리리라",
+      "하늘과 땅이 나를 찬송하리라",
+      "나의 이름을 영원히 기억하라"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 45:5 — '나는 여호와라 나 외에 다른 이가 없나니 나 밖에 신이 없느니라'"
+  },
+  {
+    "id": "q167",
+    "origin": "modified",
+    "originalQuestionNo": 201,
+    "category": "1~44과",
+    "unit": "39과 순결한 삶",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "창세기 39:12",
+    "question": "보디발의 아내가 요셉의 옷을 붙잡고 유혹할 때 요셉이 보인 즉각적인 행동은 무엇이었나요?",
+    "choices": [
+      "옷을 여인의 손에 버려두고 밖으로 나갔다",
+      "여인의 손을 뿌리치고 설득했다",
+      "주인 보디발을 즉시 불러 고발했다",
+      "조용히 방에 남아 기도로 물리쳤다"
+    ],
+    "answerIndex": 0,
+    "explanation": "창세기 39:12 — '그러나 요셉이 자기의 옷을 그 여인의 손에 버려두고 밖으로 나가매'"
+  },
+  {
+    "id": "q168",
+    "origin": "modified",
+    "originalQuestionNo": 203,
+    "category": "1~44과",
+    "unit": "39과 순결한 삶",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "골로새서 3:5",
+    "question": "골로새서 3장 5절에서 바울이 '땅에 있는 지체를 죽이라'며 열거한 죄악에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "음란과 부정",
+      "사욕과 악한 정욕",
+      "탐심",
+      "교만"
+    ],
+    "answerIndex": 3,
+    "explanation": "골로새서 3:5 — 음란, 부정, 사욕(더러운 욕심), 악한 정욕, 탐심을 죽이라 하셨습니다. (원본 203번 5지선다 재구성)"
+  },
+  {
+    "id": "q169",
+    "origin": "modified",
+    "originalQuestionNo": 205,
+    "category": "1~44과",
+    "unit": "39과 순결한 삶",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "잠언 4:23",
+    "question": "잠언 4장 23절에서 '모든 지킬 만한 것 중에 더욱 네 마음을 지키라'고 권면하는 이유는 무엇인가요?",
+    "choices": [
+      "생명의 근원이 이에서 남이니라",
+      "지혜의 시작이 이에서 남이니라",
+      "모든 복이 이에서 남이니라",
+      "건강의 뿌리가 이에서 남이니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "잠언 4:23 — '모든 지킬 만한 것 중에 더욱 네 마음을 지키라 생명의 근원이 이에서 남이니라'"
+  },
+  {
+    "id": "q170",
+    "origin": "modified",
+    "originalQuestionNo": 202,
+    "category": "1~44과",
+    "unit": "39과 순결한 삶",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "출애굽기 20:14",
+    "question": "십계명 중에서 순결한 삶과 가정을 지키라는 명령인 제7계명은 무엇인가요?",
+    "choices": [
+      "간음하지 말라",
+      "살인하지 말라",
+      "도둑질하지 말라",
+      "네 부모를 공경하라"
+    ],
+    "answerIndex": 0,
+    "explanation": "십계명 제7계명은 '간음하지 말라'입니다."
+  },
+  {
+    "id": "q171",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "39과 순결한 삶",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "디모데후서 2:22",
+    "question": "디모데후서 2장 22절에서 '청년의 정욕을 피하고 주를 깨끗한 마음으로 부르는 자들과 함께 따르라'고 권면한 네 가지 덕목이 바르게 짝지어진 것은 무엇인가요?",
+    "choices": [
+      "의와 믿음과 사랑과 화평",
+      "지혜와 지식과 절제와 인내",
+      "온유와 겸손과 감사와 찬송",
+      "경건과 정직과 자비와 소망"
+    ],
+    "answerIndex": 0,
+    "explanation": "디모데후서 2:22 — '너는 청년의 정욕을 피하고 주를 깨끗한 마음으로 부르는 자들과 함께 의와 믿음과 사랑과 화평을 따르라'"
+  },
+  {
+    "id": "q172",
+    "origin": "modified",
+    "originalQuestionNo": 209,
+    "category": "1~44과",
+    "unit": "40과 건강한 부부 관계",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "데살로니가전서 4:3-5",
+    "question": "데살로니가전서 4장 3~5절에서 거룩하고 건강한 부부 관계를 유지하는 삶으로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "색욕에 빠지지 않고, 거룩함과 존귀함으로 아내를 대함",
+      "항상 함께 일하고, 많은 재산을 모아 나눔",
+      "서로 간섭하지 않고, 각자의 신앙을 독립적으로 지킴",
+      "감정을 절제하고, 침묵으로 서로를 존중함"
+    ],
+    "answerIndex": 0,
+    "explanation": "데살로니가전서 4:4-5 — 각기 거룩함과 존귀함으로 자기의 아내 대할 줄을 알고 이방인과 같이 색욕을 따르지 말라. (원본 209번 복수정답 재구성)"
+  },
+  {
+    "id": "q173",
+    "origin": "modified",
+    "originalQuestionNo": 210,
+    "category": "1~44과",
+    "unit": "40과 건강한 부부 관계",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "로마서 1:26-27",
+    "question": "로마서 1장 26~27절에서 하나님이 순리를 거스르는 동성애에 대해 평가하신 표현으로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "부끄러운 일이며 그릇됨에 상당한 보응을 받을 일",
+      "개인의 자유이며 시대 문화의 한 형태",
+      "일시적인 실수이며 법으로만 다스릴 일",
+      "마음의 연약함이며 육체에는 영향이 없는 일"
+    ],
+    "answerIndex": 0,
+    "explanation": "로마서 1:26-27 — 부끄러운 욕심과 부끄러운 일이며 그릇됨에 상당한 보응을 받습니다. (원본 210번 복수정답 재구성)"
+  },
+  {
+    "id": "q174",
+    "origin": "modified",
+    "originalQuestionNo": 207,
+    "category": "1~44과",
+    "unit": "40과 건강한 부부 관계",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "레위기 19:2",
+    "question": "레위기 19장 2절에서 하나님이 우리에게 '너희는 거룩하라'고 명하신 근본 이유는 무엇인가요?",
+    "choices": [
+      "나 여호와 너희 하나님이 거룩함이니라",
+      "세상 사람들에게 본이 되어야 함이니라",
+      "제사장 나라의 율법을 지켜야 함이니라",
+      "심판 날에 상급을 받기 위함이니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "레위기 19:2 — '너희는 거룩하라 이는 나 여호와 너희 하나님이 거룩함이니라'"
+  },
+  {
+    "id": "q175",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "40과 건강한 부부 관계",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "히브리서 13:4",
+    "question": "히브리서 13장 4절에서 '모든 사람은 결혼을 귀히 여기고 침소를 더럽히지 않게 하라'고 하며 하나님이 심판하신다고 경고한 대상은 누구인가요?",
+    "choices": [
+      "음행하는 자들과 간음하는 자들",
+      "다투는 자들과 시기하는 자들",
+      "거짓말하는 자들과 도둑질하는 자들",
+      "교만한 자들과 게으른 자들"
+    ],
+    "answerIndex": 0,
+    "explanation": "히브리서 13:4 — '음행하는 자들과 간음하는 자들을 하나님이 심판하시리라'"
+  },
+  {
+    "id": "q176",
+    "origin": "modified",
+    "originalQuestionNo": 212,
+    "category": "1~44과",
+    "unit": "41과 중독",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "고린도전서 6:15, 19-20",
+    "question": "고린도전서 6장이 가르치는 그리스도인의 '몸'에 대한 설명으로 틀린 것은 무엇인가요?",
+    "choices": [
+      "그리스도의 지체이다",
+      "성령이 거하시는 전이다",
+      "주님을 위해서 있는 값으로 산 몸이다",
+      "오직 나 자신의 소유이므로 내 마음대로 써도 되는 몸이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "고린도전서 6:19-20 — '너희는 너희 자신의 것이 아니라 값으로 산 것이 되었으니 그런즉 너희 몸으로 하나님께 영광을 돌리라'"
+  },
+  {
+    "id": "q177",
+    "origin": "modified",
+    "originalQuestionNo": 216,
+    "category": "1~44과",
+    "unit": "41과 중독",
+    "sourceType": "외울말씀",
+    "difficulty": "killer",
+    "verse": "고린도전서 6:12",
+    "question": "고린도전서 6장 12절 본문에 정확히 등장하지 않는 단어는 무엇인가요?",
+    "choices": [
+      "가하나",
+      "유익한",
+      "얽매이지",
+      "가능하나"
+    ],
+    "answerIndex": 3,
+    "explanation": "고린도전서 6:12 — '모든 것이 내게 가하나 다 유익한 것이 아니요 모든 것이 내게 가하나 내가 무엇에든지 얽매이지 아니하리라' ('가능하나'가 아니라 '가하나')"
+  },
+  {
+    "id": "q178",
+    "origin": "modified",
+    "originalQuestionNo": 213,
+    "category": "1~44과",
+    "unit": "41과 중독",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "이사야 43:7",
+    "question": "이사야 43장 7절에서 하나님이 우리를 창조하신 궁극적 목적은 무엇이라고 말씀하시나요?",
+    "choices": [
+      "하나님의 영광을 위하여",
+      "인간의 즐거움을 위하여",
+      "세상의 발전을 위하여",
+      "만물의 번성을 위하여"
+    ],
+    "answerIndex": 0,
+    "explanation": "이사야 43:7 — '내 이름으로 불려지는 모든 자 곧 내가 내 영광을 위하여 창조한 자를 오게 하라'"
+  },
+  {
+    "id": "q179",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "41과 중독",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "고린도전서 6:18",
+    "question": "고린도전서 6장 18절에서 '사람이 범하는 죄마다 몸 밖에 있거니와' 누구는 자기 몸에 죄를 범한다고 경고하나요?",
+    "choices": [
+      "음행하는 자",
+      "거짓말하는 자",
+      "탐욕을 부리는 자",
+      "분노하는 자"
+    ],
+    "answerIndex": 0,
+    "explanation": "고린도전서 6:18 — '음행을 피하라 사람이 범하는 죄마다 몸 밖에 있거니와 음행하는 자는 자기 몸에 죄를 범하느니라'"
+  },
+  {
+    "id": "q180",
+    "origin": "modified",
+    "originalQuestionNo": 218,
+    "category": "1~44과",
+    "unit": "42과 고난과 회복",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "욥기 1장",
+    "question": "욥기 1장에서 욥에게 하루아침에 닥친 고난의 내용이 아닌 것은 무엇인가요?",
+    "choices": [
+      "스바 사람들이 소와 나귀를 빼앗고 종들을 죽였다",
+      "하늘에서 불이 내려와 양과 종들을 불살랐다",
+      "갈대아 사람들이 낙타를 강탈하고 큰 바람에 자녀들이 죽었다",
+      "욥의 모든 친구들이 도망가 끝내 찾아오지 않았다"
+    ],
+    "answerIndex": 3,
+    "explanation": "욥기 1장 — 욥은 재산과 자녀를 잃었으나 친구들은 위로하러 찾아왔습니다. (원본 218번 6지선다 재구성)"
+  },
+  {
+    "id": "q181",
+    "origin": "modified",
+    "originalQuestionNo": 220,
+    "category": "1~44과",
+    "unit": "42과 고난과 회복",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "욥기 1:22",
+    "question": "극심한 고난 중에도 욥이 땅에 엎드려 예배한 뒤 성경이 욥에 대해 기록한 평가로 옳은 것은 무엇인가요?",
+    "choices": [
+      "이 모든 일에 욥이 범죄하지 아니하고 하나님을 향하여 원망하지 아니하니라",
+      "이 모든 일에 욥이 슬퍼하지 아니하고 기쁨으로 찬송하니라",
+      "이 모든 일에 욥이 침묵하며 아무 말도 하지 아니하니라",
+      "이 모든 일에 욥이 사탄을 꾸짖고 물리치니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "욥기 1:22 — '이 모든 일에 욥이 범죄하지 아니하고 하나님을 향하여 원망하지 아니하니라'"
+  },
+  {
+    "id": "q182",
+    "origin": "modified",
+    "originalQuestionNo": 221,
+    "category": "1~44과",
+    "unit": "42과 고난과 회복",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "욥기 1:21",
+    "question": "욥기 1장 21절에서 욥이 엎드려 예배하며 드린 고백에 포함되지 않는 내용은 무엇인가요?",
+    "choices": [
+      "내가 모태에서 알몸으로 나왔사온즉 또한 알몸이 그리로 돌아가올지라",
+      "주신 이도 여호와시요 거두신 이도 여호와시오니",
+      "여호와의 이름이 찬송을 받으실지니이다",
+      "나는 죄인이오나 하나님의 은혜를 사모하나이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "욥기 1:21 — '내가 모태에서 알몸으로 나왔사온즉... 주신 이도 여호와시요 거두신 이도 여호와시오니 여호와의 이름이 찬송을 받으실지니이다'"
+  },
+  {
+    "id": "q183",
+    "origin": "modified",
+    "originalQuestionNo": 217,
+    "category": "1~44과",
+    "unit": "42과 고난과 회복",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "욥기 1:1",
+    "question": "욥기 1장 1절에서 성경이 소개하는 욥의 신앙적 성품으로 가장 정확한 것은 무엇인가요?",
+    "choices": [
+      "온전하고 정직하여 하나님을 경외하며 악에서 떠난 자",
+      "부유하고 지혜로워 많은 제사를 드린 자",
+      "강하고 담대하여 원수를 물리친 자",
+      "가난한 이웃을 구제하고 찬양을 즐긴 자"
+    ],
+    "answerIndex": 0,
+    "explanation": "욥기 1:1 — '그 사람은 온전하고 정직하여 하나님을 경외하며 악에서 떠난 자더라'"
+  },
+  {
+    "id": "q184",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "42과 고난과 회복",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "호세아 6:1",
+    "question": "호세아 6장 1절에서 '오라 우리가 여호와께로 돌아가자'며 선포하는 회복의 약속으로 옳은 것은 무엇인가요?",
+    "choices": [
+      "여호와께서 우리를 찢으셨으나 도로 낫게 하실 것이요 우리를 치셨으나 싸매어 주실 것임이라",
+      "여호와께서 우리를 낮추셨으나 만민 위에 높이 세워 주실 것임이라",
+      "여호와께서 우리를 광야에 두셨으나 젖과 꿀로 채워 주실 것임이라",
+      "여호와께서 우리를 흩으셨으나 성전을 다시 세우게 하실 것임이라"
+    ],
+    "answerIndex": 0,
+    "explanation": "호세아 6:1 — '여호와께서 우리를 찢으셨으나 도로 낫게 하실 것이요 우리를 치셨으나 싸매어 주실 것임이라'"
+  },
+  {
+    "id": "q185",
+    "origin": "modified",
+    "originalQuestionNo": 223,
+    "category": "1~44과",
+    "unit": "43과 사회적 회복",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "신명기 10:19",
+    "question": "신명기 10장 19절에서 하나님이 이스라엘 백성에게 '너희도 애굽 땅에서 나그네 되었음이라'고 하시며 명하신 태도는 무엇인가요?",
+    "choices": [
+      "나그네를 사랑하라",
+      "나그네를 경계하라",
+      "나그네에게 세금을 거두라",
+      "나그네를 성 밖에 두라"
+    ],
+    "answerIndex": 0,
+    "explanation": "신명기 10:19 — '너희는 나그네를 사랑하라 전에 너희도 애굽 땅에서 나그네 되었음이니라'"
+  },
+  {
+    "id": "q186",
+    "origin": "modified",
+    "originalQuestionNo": 224,
+    "category": "1~44과",
+    "unit": "43과 사회적 회복",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "신명기 10:18",
+    "question": "신명기 10장 18절에서 하나님이 고아와 과부를 위해 정의를 행하시고 나그네를 사랑하여 그에게 주시는 두 가지는 무엇인가요?",
+    "choices": [
+      "떡과 옷",
+      "돈과 집",
+      "땅과 양",
+      "은과 금"
+    ],
+    "answerIndex": 0,
+    "explanation": "신명기 10:18 — '고아와 과부를 위하여 정의를 행하시며 나그네를 사랑하여 그에게 떡과 옷을 주시나니'"
+  },
+  {
+    "id": "q187",
+    "origin": "modified",
+    "originalQuestionNo": 225,
+    "category": "1~44과",
+    "unit": "43과 사회적 회복",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "야고보서 1:27",
+    "question": "야고보서 1장 27절에 비추어 볼 때 고아와 과부 등 약자를 환난 중에 돌보는 일이 중요한 이유는 무엇인가요?",
+    "choices": [
+      "하나님 아버지 앞에서 정결하고 더러움이 없는 참된 경건(신앙의 표현)이기 때문에",
+      "세상 사람들에게 교회의 위상을 높이기 때문에",
+      "율법의 제사를 대신할 수 있기 때문에",
+      "훗날 물질의 보상을 두 배로 받기 때문에"
+    ],
+    "answerIndex": 0,
+    "explanation": "야고보서 1:27 — 고아와 과부를 그 환난 중에 돌보고 자기를 지켜 세속에 물들지 아니하는 것이 참된 경건입니다."
+  },
+  {
+    "id": "q188",
+    "origin": "modified",
+    "originalQuestionNo": 226,
+    "category": "1~44과",
+    "unit": "44과 총체적 회복",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "이사야 61:1",
+    "question": "이사야 61장 1절에서 주의 영이 임하신 메시아가 아름다운 소식과 자유를 선포하는 대상에 직접 언급되지 않은 것은 무엇인가요?",
+    "choices": [
+      "가난한 자",
+      "마음이 상한 자",
+      "포로 된 자와 갇힌 자",
+      "육신이 병든 자"
+    ],
+    "answerIndex": 3,
+    "explanation": "이사야 61:1 — 가난한 자, 마음이 상한 자, 포로 된 자, 갇힌 자가 기록되어 있습니다. (원본 226번 5지선다 재구성)"
+  },
+  {
+    "id": "q189",
+    "origin": "modified",
+    "originalQuestionNo": 228,
+    "category": "1~44과",
+    "unit": "44과 총체적 회복",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "이사야 61:4",
+    "question": "이사야 61장 4절에서 회복의 날에 황폐하였던 곳들이 변화될 모습으로 기록되지 않은 표현은 무엇인가요?",
+    "choices": [
+      "오래 황폐하였던 곳을 다시 쌓을 것이다",
+      "옛부터 무너진 곳을 다시 일으킬 것이다",
+      "대대로 무너져 있던 것들을 중수할 것이다",
+      "마른 땅이 강처럼 다시 살아날 것이다"
+    ],
+    "answerIndex": 3,
+    "explanation": "이사야 61:4 — 다시 쌓을 것이며, 다시 일으킬 것이며, 중수할 것이라고 기록되어 있습니다."
+  },
+  {
+    "id": "q190",
+    "origin": "modified",
+    "originalQuestionNo": 229,
+    "category": "1~44과",
+    "unit": "44과 총체적 회복",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "미가 6:8",
+    "question": "미가서 6장 8절에서 여호와께서 우리에게 구하시는 세 가지에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "정의를 행하는 것",
+      "인자를 사랑하는 것",
+      "겸손하게 네 하나님과 함께 행하는 것",
+      "매일 아침 제물을 바치는 것"
+    ],
+    "answerIndex": 3,
+    "explanation": "미가 6:8 — '여호와께서 네게 구하시는 것은 오직 정의를 행하며 인자를 사랑하며 겸손하게 네 하나님과 함께 행하는 것이 아니냐'"
+  },
+  {
+    "id": "q191",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "1~44과",
+    "unit": "44과 총체적 회복",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "이사야 61:3",
+    "question": "이사야 61장 3절에서 시온에서 슬퍼하는 자에게 주시는 회복의 선물이 바르게 연결되지 않은 것은 무엇인가요?",
+    "choices": [
+      "재를 대신하여 — 화관",
+      "슬픔을 대신하여 — 기쁨의 기름",
+      "근심을 대신하여 — 찬송의 옷",
+      "눈물을 대신하여 — 금 면류관"
+    ],
+    "answerIndex": 3,
+    "explanation": "이사야 61:3 — 재 대신 화관, 슬픔 대신 기쁨의 기름, 근심 대신 찬송의 옷을 주시고 '의의 나무'라 일컬음을 받게 하십니다."
+  },
+  {
+    "id": "q192",
+    "origin": "modified",
+    "originalQuestionNo": 247,
+    "category": "고난주간·부활",
+    "unit": "고난주간(금) 예수님의 죽음을 준비한 마리아",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "요한복음 12:1",
+    "question": "유월절 엿새 전에 예수께서 다시 살리신 나사로와 마르다·마리아가 살고 있던 마을은 어디인가요?",
+    "choices": [
+      "벳새다",
+      "베다니",
+      "나사렛",
+      "베들레헴"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한복음 12:1 — '유월절 엿새 전에 예수께서 베다니에 이르시니 이 곳은 예수께서 죽은 자 가운데서 살리신 나사로가 있는 곳이라'"
+  },
+  {
+    "id": "q193",
+    "origin": "modified",
+    "originalQuestionNo": 249,
+    "category": "고난주간·부활",
+    "unit": "고난주간(금) 예수님의 죽음을 준비한 마리아",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 12:5",
+    "question": "가룟 유다가 마리아의 향유를 팔아 가난한 자들에게 주지 않았다며 비난할 때 언급한 향유의 가치는 얼마였나요?",
+    "choices": [
+      "일백 데나리온",
+      "이백 데나리온",
+      "삼백 데나리온",
+      "오백 데나리온"
+    ],
+    "answerIndex": 2,
+    "explanation": "요한복음 12:5 — '이 향유를 어찌하여 삼백 데나리온에 팔아 가난한 자들에게 주지 아니하였느냐'"
+  },
+  {
+    "id": "q194",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "고난주간·부활",
+    "unit": "고난주간(금) 예수님의 죽음을 준비한 마리아",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 12:3, 6",
+    "question": "요한복음 12장 3절과 6절의 내용으로 바르게 짝지어진 것은 무엇인가요?",
+    "choices": [
+      "순전한 나드 한 근 · 가룟 유다는 도둑이라 돈궤를 맡고 훔쳐 감",
+      "순전한 몰약 두 근 · 가룟 유다는 가난한 자들을 진심으로 걱정함",
+      "순전한 유향 한 근 · 마르다가 향유를 예수님의 머리에 부음",
+      "순전한 나드 세 근 · 대제사장들이 향유 값을 물어봄"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 12:3, 6 — 마리아는 순전한 나드 한 근을 발에 붓고 머리털로 닦았으며, 유다는 도둑이라 돈궤를 맡아 훔쳐 갔습니다."
+  },
+  {
+    "id": "q195",
+    "origin": "modified",
+    "originalQuestionNo": 243,
+    "category": "고난주간·부활",
+    "unit": "고난주간(목) 예수님을 영접한 삭개오",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "누가복음 19:1-10",
+    "question": "누가복음 19장에 등장하는 삭개오에 대한 설명으로 사실과 다른 것은 무엇인가요?",
+    "choices": [
+      "여리고에 살던 세리장이요 부자였다",
+      "'존귀한(순결한) 자'라는 이름의 뜻을 가졌다",
+      "예수님을 보고자 돌무화과나무에 올라갔다",
+      "예수님을 만나자마자 먼저 선지자라고 불렀다"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 19:1-8 — 삭개오는 예수님을 선지자라 부른 것이 아니라 '주여'라고 부르며 회개했습니다."
+  },
+  {
+    "id": "q196",
+    "origin": "modified",
+    "originalQuestionNo": 244,
+    "category": "고난주간·부활",
+    "unit": "고난주간(목) 예수님을 영접한 삭개오",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 19:8",
+    "question": "예수님을 영접한 삭개오가 '가난한 자들에게 나누어 줄 몫'과 '속여 빼앗은 일을 갚을 배수'를 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "소유의 절반 · 네 갑절",
+      "소유의 전부 · 두 갑절",
+      "소유의 십분의 일 · 네 갑절",
+      "소유의 절반 · 일곱 갑절"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 19:8 — '내 소유의 절반을 가난한 자들에게 주겠사오며 만일 누구의 것을 속여 빼앗은 일이 있으면 네 갑절이나 갚겠나이다'"
+  },
+  {
+    "id": "q197",
+    "origin": "modified",
+    "originalQuestionNo": 245,
+    "category": "고난주간·부활",
+    "unit": "고난주간(목) 예수님을 영접한 삭개오",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 19:4",
+    "question": "키가 작았던 삭개오가 지나가시는 예수님을 보기 위해 올라간 나무는 무엇인가요?",
+    "choices": [
+      "무화과나무",
+      "돌무화과나무",
+      "감람나무",
+      "백향목"
+    ],
+    "answerIndex": 1,
+    "explanation": "누가복음 19:4 — '앞으로 달려가서 보기 위하여 돌무화과나무에 올라가니'"
+  },
+  {
+    "id": "q198",
+    "origin": "modified",
+    "originalQuestionNo": 238,
+    "category": "고난주간·부활",
+    "unit": "고난주간(수) 주님을 따른 제자들",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 1:47",
+    "question": "예수께서 자기에게 오는 것을 보시고 '보라 이는 참으로 이스라엘 사람이라 그 속에 간사한 것이 없도다'라고 칭찬하신 제자는 누구인가요?",
+    "choices": [
+      "빌립",
+      "안드레",
+      "나다나엘",
+      "시몬 베드로"
+    ],
+    "answerIndex": 2,
+    "explanation": "요한복음 1:47 — 예수께서 나다나엘을 보시고 그 속에 간사한 것이 없는 참 이스라엘 사람이라 하셨습니다."
+  },
+  {
+    "id": "q199",
+    "origin": "modified",
+    "originalQuestionNo": 241,
+    "category": "고난주간·부활",
+    "unit": "고난주간(수) 주님을 따른 제자들",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "요한복음 1:48",
+    "question": "요한복음 1장 48절에서 예수께서 빌립이 부르기 전에 나다나엘이 어느 나무 아래에 있을 때 이미 보았다고 하셨나요?",
+    "choices": [
+      "무화과나무",
+      "감람나무",
+      "종려나무",
+      "돌무화과나무"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 1:48 — '빌립이 너를 부르기 전에 네가 무화과나무 아래에 있을 때에 보았노라' (삭개오의 돌무화과나무와 구분 주의!)"
+  },
+  {
+    "id": "q200",
+    "origin": "modified",
+    "originalQuestionNo": 239,
+    "category": "고난주간·부활",
+    "unit": "고난주간(수) 주님을 따른 제자들",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "마태복음 16:16",
+    "question": "예수님을 향해 '주는 그리스도시요 살아 계신 하나님의 아들이시니이다'라고 고백한 제자는 누구인가요?",
+    "choices": [
+      "베드로",
+      "요한",
+      "마태",
+      "야고보"
+    ],
+    "answerIndex": 0,
+    "explanation": "시몬 베드로가 예수님을 그리스도시요 살아 계신 하나님의 아들로 고백했습니다."
+  },
+  {
+    "id": "q201",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "고난주간·부활",
+    "unit": "고난주간(수) 주님을 따른 제자들",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 1:44",
+    "question": "요한복음 1장 44절에서 빌립과 안드레와 베드로 세 제자의 공통 고향(한 동네)으로 기록된 곳은 어디인가요?",
+    "choices": [
+      "나사렛",
+      "가버나움",
+      "벳새다",
+      "베다니"
+    ],
+    "answerIndex": 2,
+    "explanation": "요한복음 1:44 — '빌립은 안드레와 베드로와 한 동네 벳새다 사람이라'"
+  },
+  {
+    "id": "q202",
+    "origin": "modified",
+    "originalQuestionNo": 231,
+    "category": "고난주간·부활",
+    "unit": "고난주간(월) 순종의 마리아",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 1:38",
+    "question": "가브리엘 천사의 수태고지를 들은 마리아가 순종으로 고백한 말씀은 무엇인가요?",
+    "choices": [
+      "주의 여종이오니 말씀대로 내게 이루어지이다",
+      "나는 연약하오니 다른 이를 택하소서",
+      "주의 뜻이오니 표적을 먼저 보이소서",
+      "주의 여종이오니 내게 지혜를 주소서"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 1:38 — '마리아가 이르되 주의 여종이오니 말씀대로 내게 이루어지이다 하매 천사가 떠나가니라'"
+  },
+  {
+    "id": "q203",
+    "origin": "modified",
+    "originalQuestionNo": 232,
+    "category": "고난주간·부활",
+    "unit": "고난주간(월) 순종의 마리아",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 22:42",
+    "question": "십자가를 앞두신 예수께서 감람 산(겟세마네)에서 드리신 순종의 기도는 무엇인가요?",
+    "choices": [
+      "내 원대로 마시옵고 아버지의 원대로 되기를 원하나이다",
+      "아버지의 뜻이라도 이 잔을 반드시 거두어 주소서",
+      "제자들이 깨어 있도록 능력을 주소서",
+      "내 뜻과 아버지의 뜻이 같게 하소서"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 22:42 — '그러나 내 원대로 마시옵고 아버지의 원대로 되기를 원하나이다'"
+  },
+  {
+    "id": "q204",
+    "origin": "modified",
+    "originalQuestionNo": 233,
+    "category": "고난주간·부활",
+    "unit": "고난주간(월) 순종의 마리아",
+    "sourceType": "공과",
+    "difficulty": "medium",
+    "verse": "고린도후서 1:19",
+    "question": "고린도후서 1장 19절에서 하나님의 아들 예수 그리스도는 '예 하고 아니라 함이 되지 아니하셨으니' 그에게는 무엇만 된다고 했나요?",
+    "choices": [
+      "감사만 된다",
+      "예만 된다",
+      "기쁨만 된다",
+      "영광만 된다"
+    ],
+    "answerIndex": 1,
+    "explanation": "고린도후서 1:19 — '하나님의 아들 예수 그리스도는 예 하고 아니라 함이 되지 아니하셨으니 그에게는 예만 되었느니라'"
+  },
+  {
+    "id": "q205",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "고난주간·부활",
+    "unit": "고난주간(월) 순종의 마리아",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 1:26, 36",
+    "question": "가브리엘 천사가 마리아를 찾아갔을 때, 마리아의 친족 엘리사벳이 늙어서 아이를 밴 지 이미 몇 달이 되었다고 알려 주었나요?",
+    "choices": [
+      "석 달",
+      "다섯 달",
+      "여섯 달",
+      "아홉 달"
+    ],
+    "answerIndex": 2,
+    "explanation": "누가복음 1:36 — '보라 네 친족 엘리사벳도 늙어서 아들을 배었느니라 본래 임신하지 못한다고 알려진 이가 이미 여섯 달이 되었나니'"
+  },
+  {
+    "id": "q206",
+    "origin": "modified",
+    "originalQuestionNo": 250,
+    "category": "고난주간·부활",
+    "unit": "고난주간(토) 구레네 사람 시몬",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "마가복음 15:21-22",
+    "question": "예수께서 십자가를 지신 때는 유대인의 어느 절기였나요?",
+    "choices": [
+      "유월절",
+      "오순절",
+      "초막절",
+      "수전절"
+    ],
+    "answerIndex": 0,
+    "explanation": "예수님은 유월절 어린 양으로 유월절에 십자가를 지셨습니다."
+  },
+  {
+    "id": "q207",
+    "origin": "modified",
+    "originalQuestionNo": 252,
+    "category": "고난주간·부활",
+    "unit": "고난주간(토) 구레네 사람 시몬",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "마가복음 15:21",
+    "question": "마가복음 15장 21절에서 예수님의 십자가를 억지로 대신 지고 간 구레네 사람 시몬의 두 아들의 이름은 무엇인가요?",
+    "choices": [
+      "알렉산더와 루포",
+      "야고보와 요한",
+      "게바와 안드레",
+      "바나바와 마가"
+    ],
+    "answerIndex": 0,
+    "explanation": "마가복음 15:21 — '알렉산더와 루포의 아버지인 구레네 사람 시몬이 시골로부터 와서 지나가는데'"
+  },
+  {
+    "id": "q208",
+    "origin": "modified",
+    "originalQuestionNo": 253,
+    "category": "고난주간·부활",
+    "unit": "고난주간(토) 구레네 사람 시몬",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "마가복음 15:22",
+    "question": "마가복음 15장 22절에서 번역하면 '해골의 곳'이라는 뜻을 가진, 예수께서 십자가에 못 박히신 장소는 어디인가요?",
+    "choices": [
+      "골고다",
+      "게데스",
+      "골로새",
+      "그레데"
+    ],
+    "answerIndex": 0,
+    "explanation": "마가복음 15:22 — '예수를 끌고 골고다라 하는 곳(번역하면 해골의 곳)에 이르러'"
+  },
+  {
+    "id": "q209",
+    "origin": "modified",
+    "originalQuestionNo": 234,
+    "category": "고난주간·부활",
+    "unit": "고난주간(화) 준비한 세례 요한",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "마가복음 1:6",
+    "question": "마가복음 1장 6절에 기록된 세례 요한의 광야 생활 모습으로 사실과 다른 것은 무엇인가요?",
+    "choices": [
+      "낙타털 옷을 입었다",
+      "허리에 가죽 띠를 띠었다",
+      "메뚜기와 석청을 먹었다",
+      "예루살렘 성전에서 많은 구제를 행했다"
+    ],
+    "answerIndex": 3,
+    "explanation": "마가복음 1:6 — 요한은 낙타털 옷을 입고 허리에 가죽 띠를 띠고 메뚜기와 석청을 먹었습니다."
+  },
+  {
+    "id": "q210",
+    "origin": "modified",
+    "originalQuestionNo": 237,
+    "category": "고난주간·부활",
+    "unit": "고난주간(화) 준비한 세례 요한",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "요한복음 1:29",
+    "question": "세례 요한이 예수님을 바라보며 '보라 세상 죄를 지고 가는 하나님의 (   )이로다'라고 증거한 호칭은 무엇인가요?",
+    "choices": [
+      "어린 양",
+      "대제사장",
+      "선지자",
+      "목자"
+    ],
+    "answerIndex": 0,
+    "explanation": "세례 요한은 예수님을 '세상 죄를 지고 가는 하나님의 어린 양'으로 증거했습니다."
+  },
+  {
+    "id": "q211",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "고난주간·부활",
+    "unit": "고난주간(화) 준비한 세례 요한",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "마가복음 1:8",
+    "question": "마가복음 1장 8절에서 세례 요한이 자신의 세례와 예수님의 세례를 대조하며 선포한 말씀은 무엇인가요?",
+    "choices": [
+      "나는 물로 세례를 베풀었거니와 그는 성령으로 세례를 베푸시리라",
+      "나는 광야에서 세례를 베풀었거니와 그는 성전에서 세례를 베푸시리라",
+      "나는 죄인에게 세례를 베풀었거니와 그는 의인에게 세례를 베푸시리라",
+      "나는 회개의 세례를 베풀었거니와 그는 율법의 세례를 베푸시리라"
+    ],
+    "answerIndex": 0,
+    "explanation": "마가복음 1:8 — '나는 너희에게 물로 세례를 베풀었거니와 그는 너희에게 성령으로 세례를 베푸시리라'"
+  },
+  {
+    "id": "q212",
+    "origin": "modified",
+    "originalQuestionNo": 260,
+    "category": "고난주간·부활",
+    "unit": "부활주일 새로운 생명과 삶",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 20:6-7",
+    "question": "요한복음 20장에서 시몬 베드로가 빈 무덤 안에 들어가 목격한 두 가지 물건으로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "세마포와 머리를 쌌던 수건",
+      "가시면류관과 세마포",
+      "창과 머리를 쌌던 수건",
+      "향품 그릇과 돌판"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 20:6-7 — 세마포가 놓였고 또 머리를 쌌던 수건은 세마포와 함께 놓이지 않고 딴 곳에 쌌던 대로 놓여 있었습니다. (원본 260번 복수정답 재구성)"
+  },
+  {
+    "id": "q213",
+    "origin": "modified",
+    "originalQuestionNo": 261,
+    "category": "고난주간·부활",
+    "unit": "부활주일 새로운 생명과 삶",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "요한복음 20:1",
+    "question": "막달라 마리아가 무덤에서 돌이 옮겨진 것을 처음 발견한 시점은 언제인가요?",
+    "choices": [
+      "안식일 새벽",
+      "안식일 저녁",
+      "안식 후 첫날 일찍 아직 어두울 때",
+      "안식 후 첫날 저녁"
+    ],
+    "answerIndex": 2,
+    "explanation": "요한복음 20:1 — '안식 후 첫날 일찍이 아직 어두울 때에 막달라 마리아가 무덤에 와서'"
+  },
+  {
+    "id": "q214",
+    "origin": "modified",
+    "originalQuestionNo": 263,
+    "category": "고난주간·부활",
+    "unit": "부활주일 새로운 생명과 삶",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 20:4-6",
+    "question": "예수님의 빈 무덤으로 달려갔을 때 '먼저 도착한 제자'와 '무덤 안에 제일 먼저 들어간 제자'가 바르게 연결된 것은 무엇인가요?",
+    "choices": [
+      "먼저 도착: 다른 제자(요한) · 먼저 들어감: 시몬 베드로",
+      "먼저 도착: 시몬 베드로 · 먼저 들어감: 다른 제자(요한)",
+      "먼저 도착: 막달라 마리아 · 먼저 들어감: 야고보",
+      "먼저 도착: 시몬 베드로 · 먼저 들어감: 시몬 베드로"
+    ],
+    "answerIndex": 0,
+    "explanation": "요한복음 20:4-6 — 다른 제자(요한)가 더 빨리 달려가 먼저 이르렀으나 들어가지 않았고, 따라온 시몬 베드로가 무덤에 먼저 들어갔습니다."
+  },
+  {
+    "id": "q215",
+    "origin": "modified",
+    "originalQuestionNo": 254,
+    "category": "고난주간·부활",
+    "unit": "종려주일 그리스도의 길을 따라",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "요한복음 12:13",
+    "question": "예수께서 예루살렘에 입성하실 때 무리가 '호산나'를 외치며 손에 들고 흔든 나뭇가지는 무엇인가요?",
+    "choices": [
+      "감람나무 가지",
+      "종려나무 가지",
+      "포도나무 가지",
+      "백향목 가지"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한복음 12:13 — '종려나무 가지를 가지고 맞으러 나가 외치되 호산나 찬송하리로다'"
+  },
+  {
+    "id": "q216",
+    "origin": "modified",
+    "originalQuestionNo": 256,
+    "category": "고난주간·부활",
+    "unit": "종려주일 그리스도의 길을 따라",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "베드로전서 2:23",
+    "question": "베드로전서 2장 23절에서 예수께서 욕을 당하시고 고난을 받으시면서도 맞대어 욕하거나 위협하지 않으신 이유는 무엇인가요?",
+    "choices": [
+      "오직 공의로 심판하시는 하나님께 부탁하셨기 때문에",
+      "제자들이 대신 싸워 줄 것을 아셨기 때문에",
+      "로마 법정에 호소하려 하셨기 때문에",
+      "고통을 전혀 느끼지 않으셨기 때문에"
+    ],
+    "answerIndex": 0,
+    "explanation": "베드로전서 2:23 — '오직 공의로 심판하시는 이에게 부탁하시며'"
+  },
+  {
+    "id": "q217",
+    "origin": "modified",
+    "originalQuestionNo": 258,
+    "category": "고난주간·부활",
+    "unit": "종려주일 그리스도의 길을 따라",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "베드로전서 2:21",
+    "question": "베드로전서 2장 21절에서 그리스도께서 우리를 위하여 고난을 받으사 본을 끼치신 목적은 무엇인가요?",
+    "choices": [
+      "그 자취를 따라오게 하려 하셨느니라",
+      "세상의 고난을 면하게 하려 하셨느니라",
+      "율법의 의를 폐하려 하셨느니라",
+      "하늘의 천사들을 부리게 하려 하셨느니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "베드로전서 2:21 — '그리스도도 너희를 위하여 고난을 받으사 너희에게 본을 끼쳐 그 자취를 따라오게 하려 하셨느니라'"
+  },
+  {
+    "id": "q218",
+    "origin": "modified",
+    "originalQuestionNo": 255,
+    "category": "고난주간·부활",
+    "unit": "종려주일 그리스도의 길을 따라",
+    "sourceType": "공과",
+    "difficulty": "easy",
+    "verse": "베드로전서 2:21-24",
+    "question": "예수께서 종려주일에 나귀를 타고 예루살렘에 입성하신 궁극적인 이유는 무엇인가요?",
+    "choices": [
+      "우리의 죄를 대속할 십자가를 지시기 위해서",
+      "로마의 통치를 물리치고 왕위에 오르기 위해서",
+      "율법사들과 성전에서 토론하기 위해서",
+      "초막절 절기를 지키기 위해서"
+    ],
+    "answerIndex": 0,
+    "explanation": "예수님은 인류의 죄를 대신 담당하시고 십자가를 지시기 위해 예루살렘에 입성하셨습니다."
+  },
+  {
+    "id": "q219",
+    "origin": "modified",
+    "originalQuestionNo": 281,
+    "category": "절기·가정예배",
+    "unit": "나라사랑주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "로마서 13:1",
+    "question": "로마서 13장 1절에서 그리스도인이 국가와 위에 있는 권세들을 인정하고 존중해야 하는 신앙적 근거는 무엇인가요?",
+    "choices": [
+      "모든 권세는 하나님께서 정하신 것이기 때문",
+      "권세자들의 처벌을 피하기 위함이기 때문",
+      "국가가 교회의 재정을 돕기 때문",
+      "세상의 질서를 스스로 만들 수 없기 때문"
+    ],
+    "answerIndex": 0,
+    "explanation": "로마서 13:1 — '권세는 하나님으로부터 나지 않음이 없나니 모든 권세는 다 하나님께서 정하신 바라'"
+  },
+  {
+    "id": "q220",
+    "origin": "modified",
+    "originalQuestionNo": 283,
+    "category": "절기·가정예배",
+    "unit": "나라사랑주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "로마서 13:5-7",
+    "question": "로마서 13장 5~7절에 따라 성도가 권세에 복종하고 세금(조세·관세)을 바칠 때 따라야 할 기준은 무엇인가요?",
+    "choices": [
+      "진노에 대한 두려움만 아니라 양심을 따라",
+      "개인적으로 동의하는 정책일 때만",
+      "다른 사람들이 내는 정도에 맞추어",
+      "법적 강제가 있을 때에 한하여"
+    ],
+    "answerIndex": 0,
+    "explanation": "로마서 13:5-6 — 진노 때문에 할 것이 아니라 양심을 따라 복종하고 조세를 바치라고 권면합니다."
+  },
+  {
+    "id": "q221",
+    "origin": "modified",
+    "originalQuestionNo": 264,
+    "category": "절기·가정예배",
+    "unit": "맥추감사주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "시편 103:3-4",
+    "question": "시편 103편 3~4절에서 여호와께서 행하시는 은혜로 직접 언급되지 않은 것은 무엇인가요?",
+    "choices": [
+      "네 모든 죄악을 사하신다",
+      "네 모든 병을 고치신다",
+      "네 생명을 파멸에서 속량하시고 인자와 긍휼로 관을 씌우신다",
+      "네 창고에 곡식을 백 배로 채우신다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 103:3-4 — 죄 사함, 병 고침, 생명의 속량, 인자와 긍휼의 관이 기록되어 있습니다."
+  },
+  {
+    "id": "q222",
+    "origin": "modified",
+    "originalQuestionNo": 265,
+    "category": "절기·가정예배",
+    "unit": "맥추감사주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "시편 103:5",
+    "question": "시편 103편 5절에서 하나님이 좋은 것으로 소원을 만족하게 하사 우리의 청춘을 무엇 같이 새롭게 하신다고 노래하나요?",
+    "choices": [
+      "사자",
+      "사슴",
+      "독수리",
+      "종려나무"
+    ],
+    "answerIndex": 2,
+    "explanation": "시편 103:5 — '좋은 것으로 네 소원을 만족하게 하사 네 청춘을 독수리 같이 새롭게 하시는도다'"
+  },
+  {
+    "id": "q223",
+    "origin": "modified",
+    "originalQuestionNo": 266,
+    "category": "절기·가정예배",
+    "unit": "맥추감사주일",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "시편 103:2",
+    "question": "시편 103편 2절 '내 영혼아 여호와를 송축하며 그의 모든 (   )을 잊지 말지어다'에서 빈칸에 들어갈 말은 무엇인가요?",
+    "choices": [
+      "축복",
+      "은택",
+      "사랑",
+      "명령"
+    ],
+    "answerIndex": 1,
+    "explanation": "시편 103:2 — '내 영혼아 여호와를 송축하며 그의 모든 은택을 잊지 말지어다'"
+  },
+  {
+    "id": "q224",
+    "origin": "modified",
+    "originalQuestionNo": 301,
+    "category": "절기·가정예배",
+    "unit": "설날 가정예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 5:10",
+    "question": "게네사렛 호수에서 시몬 베드로의 동업자였던 세베대의 두 아들은 야고보와 누구인가요?",
+    "choices": [
+      "요한",
+      "안드레",
+      "마태",
+      "빌립"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 5:10 — '세베대의 아들로서 시몬의 동업자인 야고보와 요한도 놀랐음이라'"
+  },
+  {
+    "id": "q225",
+    "origin": "modified",
+    "originalQuestionNo": 303,
+    "category": "절기·가정예배",
+    "unit": "설날 가정예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 5:6-7",
+    "question": "누가복음 5장 6~7절에서 베드로가 말씀에 의지해 깊은 데에 그물을 내렸을 때 일어난 상황으로 본문에 기록되지 않은 것은 무엇인가요?",
+    "choices": [
+      "고기를 잡은 것이 심히 많아 그물이 찢어졌다",
+      "다른 배의 동무들이 와서 두 배에 채우매 잠기게 되었다",
+      "시몬 베드로가 놀라 예수의 무릎 아래 엎드렸다",
+      "전날보다 두 배 더 많은 고기를 잡았다"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 5:5-8 — 베드로는 밤이 새도록 잡은 것이 전혀 없었으나, 순종하자 그물이 찢어지고 두 배가 잠길 정도로 잡혔습니다."
+  },
+  {
+    "id": "q226",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "절기·가정예배",
+    "unit": "설날 가정예배",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "누가복음 5:8, 10",
+    "question": "고기가 엄청나게 잡힌 것을 보고 '주여 나를 떠나소서 나는 죄인이로소이다'라며 엎드린 베드로에게 예수께서 주신 사명의 말씀은 무엇인가요?",
+    "choices": [
+      "무서워하지 말라 이제 후로는 네가 사람을 취하리라",
+      "일어나라 내가 너를 교회의 반석으로 세우리라",
+      "염려하지 말라 네 그물이 다시는 찢어지지 아니하리라",
+      "기뻐하라 네 믿음이 너를 온전하게 하였느니라"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 5:10 — '예수께서 시몬에게 이르시되 무서워하지 말라 이제 후로는 네가 사람을 취하리라 하시니'"
+  },
+  {
+    "id": "q227",
+    "origin": "modified",
+    "originalQuestionNo": 276,
+    "category": "절기·가정예배",
+    "unit": "성탄주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "마태복음 2:11",
+    "question": "동방 박사들이 아기 예수께 경배하고 보배합을 열어 드린 세 가지 예물에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "황금",
+      "유향",
+      "몰약",
+      "진주"
+    ],
+    "answerIndex": 3,
+    "explanation": "마태복음 2:11 — '보배합을 열어 황금과 유향과 몰약을 예물로 드리니라'"
+  },
+  {
+    "id": "q228",
+    "origin": "modified",
+    "originalQuestionNo": 278,
+    "category": "절기·가정예배",
+    "unit": "성탄주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "마태복음 2:3",
+    "question": "동방 박사들이 유대인의 왕으로 나신 이를 찾으러 왔다는 소식을 들은 헤롯 왕과 온 예루살렘의 반응은 어떠했나요?",
+    "choices": [
+      "기뻐하며 환영했다",
+      "듣고 소동하였다",
+      "두려워 성문을 닫았다",
+      "즉시 베들레헴으로 갔다"
+    ],
+    "answerIndex": 1,
+    "explanation": "마태복음 2:3 — '헤롯 왕과 온 예루살렘이 듣고 소동한지라'"
+  },
+  {
+    "id": "q229",
+    "origin": "modified",
+    "originalQuestionNo": 277,
+    "category": "절기·가정예배",
+    "unit": "성탄주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "마태복음 2:1, 5-6",
+    "question": "구약 선지자의 예언대로 예수께서 태어나신 유대 땅의 고을 이름은 어디인가요?",
+    "choices": [
+      "베들레헴",
+      "나사렛",
+      "가버나움",
+      "예루살렘"
+    ],
+    "answerIndex": 0,
+    "explanation": "마태복음 2:1, 5-6 — 헤롯 왕 때에 예수께서 유대 베들레헴에서 나셨습니다."
+  },
+  {
+    "id": "q230",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "절기·가정예배",
+    "unit": "성탄주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "마태복음 2:12",
+    "question": "아기 예수께 경배를 마친 동방 박사들이 헤롯에게로 돌아가지 않고 다른 길로 고국에 돌아간 까닭은 무엇인가요?",
+    "choices": [
+      "꿈에 헤롯에게로 돌아가지 말라 지시하심을 받아서",
+      "요셉과 마리아가 비밀리에 부탁해서",
+      "별이 다른 길로 먼저 앞서 인도해서",
+      "예루살렘에 큰 기근과 소동이 일어나서"
+    ],
+    "answerIndex": 0,
+    "explanation": "마태복음 2:12 — '그들은 꿈에 헤롯에게로 돌아가지 말라 지시하심을 받아 다른 길로 고국에 돌아가니라'"
+  },
+  {
+    "id": "q231",
+    "origin": "modified",
+    "originalQuestionNo": 310,
+    "category": "절기·가정예배",
+    "unit": "송구영신예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 5:1-11, 요한복음 21:2",
+    "question": "누가복음 5장의 게네사렛 호수 사건과 요한복음 21장의 디베랴 호수 사건에 공통으로 등장하지 않는 제자는 누구인가요?",
+    "choices": [
+      "시몬 베드로",
+      "야고보",
+      "요한",
+      "나다나엘"
+    ],
+    "answerIndex": 3,
+    "explanation": "누가복음 5장에는 베드로·야고보·요한이 등장하고, 요한복음 21장에는 이들에 더해 도마와 갈릴리 가나 사람 나다나엘, 다른 제자 둘이 함께 있었습니다."
+  },
+  {
+    "id": "q232",
+    "origin": "modified",
+    "originalQuestionNo": 311,
+    "category": "절기·가정예배",
+    "unit": "송구영신예배",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "요한복음 21:11",
+    "question": "요한복음 21장 11절에서 시몬 베드로가 배 오른편에 던진 그물을 육지에 끌어 올렸을 때 잡힌 큰 물고기는 정확히 몇 마리였나요?",
+    "choices": [
+      "120마리",
+      "153마리",
+      "175마리",
+      "200마리"
+    ],
+    "answerIndex": 1,
+    "explanation": "요한복음 21:11 — '가득히 찬 큰 물고기가 백쉰세 마리라 이같이 많으나 그물이 찢어지지 아니하였더라'"
+  },
+  {
+    "id": "q233",
+    "origin": "modified",
+    "originalQuestionNo": 314,
+    "category": "절기·가정예배",
+    "unit": "송구영신예배",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "베드로전서 1:9",
+    "question": "베드로전서 1장 9절에서 믿음의 결국으로 받게 된다고 선포한 것은 무엇인가요?",
+    "choices": [
+      "영혼의 구원",
+      "세상의 형통",
+      "장수의 복",
+      "지혜의 면류관"
+    ],
+    "answerIndex": 0,
+    "explanation": "베드로전서 1:9 — '믿음의 결국 곧 영혼의 구원을 받음이라'"
+  },
+  {
+    "id": "q234",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "절기·가정예배",
+    "unit": "송구영신예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "요한복음 21:6-11",
+    "question": "요한복음 21장의 디베랴 호수 사건에 대한 세부 내용으로 사실과 다른 것은 무엇인가요?",
+    "choices": [
+      "예수님은 그물을 배 오른편에 던지라고 말씀하셨다",
+      "제자들이 육지에 올라보니 숯불 위에 생선과 떡이 놓여 있었다",
+      "큰 물고기가 백쉰세 마리나 잡혔으나 그물이 찢어지지 않았다",
+      "베드로는 옷을 벗어 배에 두고 헤엄쳐 육지로 올라왔다"
+    ],
+    "answerIndex": 3,
+    "explanation": "요한복음 21:7 — '시몬 베드로가 벗고 있다가 주님이라 하는 말을 듣고 겉옷을 두른 후에 바다로 뛰어 내리더라'"
+  },
+  {
+    "id": "q235",
+    "origin": "modified",
+    "originalQuestionNo": 285,
+    "category": "절기·가정예배",
+    "unit": "어린이주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "잠언 1:7",
+    "question": "잠언 1장 7절에서 지식(지혜)의 근본이라고 선포하는 것은 무엇인가요?",
+    "choices": [
+      "여호와를 경외하는 것",
+      "많은 책을 읽는 것",
+      "오랜 삶의 경험",
+      "어른의 칭찬을 받는 것"
+    ],
+    "answerIndex": 0,
+    "explanation": "잠언 1:7 — '여호와를 경외하는 것이 지식의 근본이거늘 미련한 자는 지혜와 훈계를 멸시하느니라'"
+  },
+  {
+    "id": "q236",
+    "origin": "modified",
+    "originalQuestionNo": 286,
+    "category": "절기·가정예배",
+    "unit": "어린이주일",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "잠언 1:10-19",
+    "question": "잠언 1장 10~19절에 기록된 절수와 악한 자의 특징 연결 중 잘못된 것은 무엇인가요?",
+    "choices": [
+      "10절 — 유혹을 함",
+      "13절 — 탐욕적임",
+      "18~19절 — 결국 파멸에 이름",
+      "19절 — 믿음이 없음"
+    ],
+    "answerIndex": 3,
+    "explanation": "잠언 1:19은 이익을 탐하여 자기의 생명을 잃는 파멸을 말하며, '믿음이 없음'은 해당하지 않습니다. (자료2 함정 메모: * 믿음이 없음은 아님!! / 원본 286번 6지선다 재구성)"
+  },
+  {
+    "id": "q237",
+    "origin": "modified",
+    "originalQuestionNo": 288,
+    "category": "절기·가정예배",
+    "unit": "어린이주일",
+    "sourceType": "외울말씀",
+    "difficulty": "easy",
+    "verse": "잠언 1:8",
+    "question": "잠언 1장 8절에서 자녀가 귀 기울여 듣고 떠나지 말아야 할 부모의 두 가지는 무엇인가요?",
+    "choices": [
+      "아비의 훈계와 어미의 법",
+      "아비의 재산과 어미의 유산",
+      "아비의 전통과 어미의 관습",
+      "아비의 명령과 어미의 기도"
+    ],
+    "answerIndex": 0,
+    "explanation": "잠언 1:8 — '내 아들아 네 아비의 훈계를 들으며 네 어미의 법을 떠나지 말라'"
+  },
+  {
+    "id": "q238",
+    "origin": "modified",
+    "originalQuestionNo": 290,
+    "category": "절기·가정예배",
+    "unit": "이단경계주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "디모데전서 4:3",
+    "question": "디모데전서 4장 3절에서 믿음에서 떠난 이단들이 금지하는 두 가지로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "혼인을 금하고 어떤 음식물을 먹지 말라고 함",
+      "예배를 금하고 찬송을 부르지 말라고 함",
+      "결혼을 금하고 기도를 소리 내어 하지 말라고 함",
+      "음식을 금하고 성경 읽기를 막음"
+    ],
+    "answerIndex": 0,
+    "explanation": "디모데전서 4:3 — '혼인을 금하고 어떤 음식물은 먹지 말라고 할 터이나' (원본 290번 복수정답 재구성)"
+  },
+  {
+    "id": "q239",
+    "origin": "modified",
+    "originalQuestionNo": 292,
+    "category": "절기·가정예배",
+    "unit": "이단경계주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "디모데전서 4:2",
+    "question": "디모데전서 4장 2절에 묘사된 거짓 이단자들의 '양심'과 '가르침'의 상태는 각각 어떠한가요?",
+    "choices": [
+      "양심은 화인을 맞았고, 가르침은 외식과 거짓말이다",
+      "양심은 부드러우나, 가르침에 지식이 없다",
+      "양심은 깨끗하나, 가르침이 율법에 치우쳤다",
+      "양심은 두려움에 차고, 가르침은 모호하다"
+    ],
+    "answerIndex": 0,
+    "explanation": "디모데전서 4:2 — '자기 양심이 화인을 맞아서 외식함으로 거짓말하는 자들이라'"
+  },
+  {
+    "id": "q240",
+    "origin": "modified",
+    "originalQuestionNo": 294,
+    "category": "절기·가정예배",
+    "unit": "이단경계주일",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "디모데전서 4:1-5",
+    "question": "디모데가 목회하던 에베소 교회를 공격하며 '육체는 악하고 영만 선하다'고 주장한 이단은 무엇인가요?",
+    "choices": [
+      "유대주의",
+      "율법주의",
+      "영지주의",
+      "신비주의"
+    ],
+    "answerIndex": 2,
+    "explanation": "공과 이단경계주일(243p) — 육체는 악하고 영만 선하다고 주장하며 혼인과 음식을 금한 이단은 '영지주의'입니다."
+  },
+  {
+    "id": "q241",
+    "origin": "modified",
+    "originalQuestionNo": 296,
+    "category": "절기·가정예배",
+    "unit": "전도선교주일",
+    "sourceType": "공과",
+    "difficulty": "killer",
+    "verse": "에스겔 37:21-23",
+    "question": "북이스라엘과 남유다의 역사적 배경으로 잘못 연결된 것은 무엇인가요?",
+    "choices": [
+      "북이스라엘은 주전 722년에 앗수르에 멸망했다",
+      "남유다는 주전 586년경 바벨론에 함락되었다",
+      "에스겔은 포로 시대에 활동한 선지자이다",
+      "북이스라엘은 바벨론에 의해 주전 586년에 멸망했다"
+    ],
+    "answerIndex": 3,
+    "explanation": "자료2 정리(p.112) — 북이스라엘은 주전 722년 앗수르에 멸망했고, 남유다가 주전 586년경 바벨론에 함락되었습니다."
+  },
+  {
+    "id": "q242",
+    "origin": "modified",
+    "originalQuestionNo": 297,
+    "category": "절기·가정예배",
+    "unit": "전도선교주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "에스겔 37:21",
+    "question": "에스겔 37장 21절에서 하나님이 이스라엘의 통일과 회복을 위해 직접 행하시는 일로 기록되지 않은 것은 무엇인가요?",
+    "choices": [
+      "잡혀 간 여러 나라에서 인도하신다",
+      "그 사방에서 모으신다",
+      "고국 땅으로 돌아가게 하신다",
+      "오래 참고 인내하신다"
+    ],
+    "answerIndex": 3,
+    "explanation": "에스겔 37:21 — '여러 나라에서 인도하며 그 사방에서 모아서 그 고국 땅으로 돌아가게 하고'"
+  },
+  {
+    "id": "q243",
+    "origin": "modified",
+    "originalQuestionNo": 300,
+    "category": "절기·가정예배",
+    "unit": "전도선교주일",
+    "sourceType": "외울말씀",
+    "difficulty": "killer",
+    "verse": "요한복음 17:21",
+    "question": "요한복음 17장 21절 예수님의 대제사장 기도 문구에 포함되지 않은 내용은 무엇인가요?",
+    "choices": [
+      "아버지께서 내 안에, 내가 아버지 안에 있는 것 같이",
+      "그들도 다 하나가 되어 우리 안에 있게 하사",
+      "세상으로 아버지께서 나를 보내신 것을 믿게 하옵소서",
+      "그들은 내 백성이 되고 나는 그들의 하나님이 되리라"
+    ],
+    "answerIndex": 3,
+    "explanation": "'그들은 내 백성이 되고 나는 그들의 하나님이 되리라'는 에스겔 37장 23절 말씀이며, 요한복음 17장 21절 구절이 아닙니다."
+  },
+  {
+    "id": "q244",
+    "origin": "modified",
+    "originalQuestionNo": 306,
+    "category": "절기·가정예배",
+    "unit": "추석가정예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 136:1-4",
+    "question": "시편 136편 1~4절에서 하나님을 찬양하며 직접 표현한 호칭에 해당하지 않는 것은 무엇인가요?",
+    "choices": [
+      "선하신 하나님",
+      "신들 중에 뛰어나신 하나님",
+      "홀로 큰 기이한 일(놀라운 일)을 행하시는 하나님",
+      "사랑의 하나님"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 136:1-4 — 선하시며, 뛰어나시고, 큰 기이한 일을 행하시는 하나님을 찬양합니다. (자료2 함정 메모: * 사랑의 하나님은 아님!!)"
+  },
+  {
+    "id": "q245",
+    "origin": "modified",
+    "originalQuestionNo": 308,
+    "category": "절기·가정예배",
+    "unit": "추석가정예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 136:5-9",
+    "question": "시편 136편 5~9절에서 하나님의 천지 창조 사역에 대해 감사한 내용에 포함되지 않는 것은 무엇인가요?",
+    "choices": [
+      "지혜로 하늘을 지으셨다",
+      "땅을 물 위에 펴셨다",
+      "큰 빛들을 지으시고 해로 낮을 주관하게 하셨다",
+      "물을 한곳 바다에 모으셨다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 136:5-9 — 지혜로 하늘을 지으시고 땅을 물 위에 펴시며 큰 빛들과 해·달·별을 지으셨습니다. (자료2 함정 메모: * 물을 바다에 모으셨다는 아님!!)"
+  },
+  {
+    "id": "q246",
+    "origin": "modified",
+    "originalQuestionNo": 309,
+    "category": "절기·가정예배",
+    "unit": "추석가정예배",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "시편 136:1",
+    "question": "시편 136편 1절 '여호와께 감사하라 그는 선하시며 그 인자하심이 영원함이로다'에서 직접 언급되지 않은 하나님의 속성은 무엇인가요?",
+    "choices": [
+      "선하시다",
+      "인자하시다",
+      "영원하시다",
+      "신실하시다"
+    ],
+    "answerIndex": 3,
+    "explanation": "시편 136:1 — 선하심, 인자하심, 영원하심이 언급됩니다. (자료2 함정 메모: * 신실하시다는 아님!!)"
+  },
+  {
+    "id": "q247",
+    "origin": "modified",
+    "originalQuestionNo": 269,
+    "category": "절기·가정예배",
+    "unit": "추수감사주일",
+    "sourceType": "본문",
+    "difficulty": "medium",
+    "verse": "누가복음 17:15-16",
+    "question": "나병에서 깨끗함을 받은 사마리아 사람이 예수님께 돌아와 보인 감사의 모습으로 바르게 짝지은 것은 무엇인가요?",
+    "choices": [
+      "큰 소리로 하나님께 영광을 돌리고, 예수의 발 아래 엎드려 감사함",
+      "제사장에게 예물을 드리고, 마을 사람들에게 전도함",
+      "성전에 올라가 찬송하고, 아홉 동료들을 다시 찾아감",
+      "예수님의 옷자락을 붙잡고, 제자가 되기를 간청함"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 17:15-16 — 큰 소리로 하나님께 영광을 돌리며 돌아와 예수의 발 아래에 엎드리어 감사했습니다. (원본 269번 복수정답 재구성)"
+  },
+  {
+    "id": "q248",
+    "origin": "modified",
+    "originalQuestionNo": 273,
+    "category": "절기·가정예배",
+    "unit": "추수감사주일",
+    "sourceType": "본문",
+    "difficulty": "killer",
+    "verse": "누가복음 17:13",
+    "question": "누가복음 17장 13절에서 나병환자 열 명이 멀리 서서 예수님을 부르며 외친 정확한 호칭은 무엇인가요?",
+    "choices": [
+      "주님이시여",
+      "다윗의 자손이여",
+      "예수 선생님이여",
+      "하나님의 아들이시여"
+    ],
+    "answerIndex": 2,
+    "explanation": "누가복음 17:13 — '소리를 높여 이르되 예수 선생님이여 우리를 불쌍히 여기소서 하거늘'"
+  },
+  {
+    "id": "q249",
+    "origin": "modified",
+    "originalQuestionNo": 270,
+    "category": "절기·가정예배",
+    "unit": "추수감사주일",
+    "sourceType": "본문",
+    "difficulty": "easy",
+    "verse": "누가복음 17:19",
+    "question": "고침 받은 뒤 유일하게 돌아와 감사한 사마리아인에게 예수께서 선포하신 축복의 말씀은 무엇인가요?",
+    "choices": [
+      "일어나 가라 네 믿음이 너를 구원하였느니라",
+      "잘하였도다 네 병이 다시는 돋지 아니하리라",
+      "너와 같은 믿음을 이스라엘에서 보지 못하였노라",
+      "가서 나머지 아홉에게도 이 소식을 전하라"
+    ],
+    "answerIndex": 0,
+    "explanation": "누가복음 17:19 — '그에게 이르시되 일어나 가라 네 믿음이 너를 구원하였느니라 하시더라'"
+  },
+  {
+    "id": "q250",
+    "origin": "outside",
+    "originalQuestionNo": null,
+    "category": "절기·가정예배",
+    "unit": "추수감사주일",
+    "sourceType": "외울말씀",
+    "difficulty": "medium",
+    "verse": "시편 50:23",
+    "question": "시편 50편 23절에서 '감사로 제사를 드리는 자가 나를 영화롭게 하나니 그의 행위를 옳게 하는 자에게 내가 무엇을 보이리라'고 하셨나요?",
+    "choices": [
+      "하나님의 구원",
+      "하늘의 복",
+      "영원한 평안",
+      "주의 영광"
+    ],
+    "answerIndex": 0,
+    "explanation": "시편 50:23 — '감사로 제사를 드리는 자가 나를 영화롭게 하나니 그의 행위를 옳게 하는 자에게 내가 하나님의 구원을 보이리라'"
+  }
+]

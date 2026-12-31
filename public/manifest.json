@@ -1,0 +1,18 @@
+{
+  "name": "성경고사 연습 - 하나님 나라 백성의 세계관",
+  "short_name": "성경고사",
+  "description": "2026 노회성경고사대회 · 2027 전국성경고사대회 장년부 4지 선다형 연습 웹앱",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#1e40af",
+  "orientation": "any",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
