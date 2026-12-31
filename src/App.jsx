@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useMemo, useState } from 'react';
+import React, { useCallback, useMemo, useState } from 'react';
 import questionsData from './data/questions.json';
 import Header from './components/Header';
 import HomeView from './components/HomeView';
@@ -16,12 +16,10 @@ import {
 import {
   loadBookmarkIds,
   loadExamHistory,
-  loadFontSize,
   loadSolvedIds,
   loadWrongIds,
   saveBookmarkIds,
   saveExamHistory,
-  saveFontSize,
   saveSolvedIds,
   saveWrongIds,
 } from './utils/storage';
@@ -29,7 +27,6 @@ import {
 export default function App() {
   // 화면 상태: home | exam | examResult | practiceSetup | practiceQuiz
   const [screen, setScreen] = useState('home');
-  const [fontSize, setFontSize] = useState(() => loadFontSize());
 
   // localStorage 영속 상태
   const [wrongIds, setWrongIds] = useState(() => loadWrongIds());
@@ -43,11 +40,6 @@ export default function App() {
 
   // 연습/복습 상태
   const [practiceSession, setPracticeSession] = useState(null);
-
-  useEffect(() => {
-    document.documentElement.setAttribute('data-font-size', fontSize);
-    saveFontSize(fontSize);
-  }, [fontSize]);
 
   const killerCount = useMemo(
     () => questionsData.filter((q) => q.difficulty === 'killer').length,
@@ -304,8 +296,6 @@ export default function App() {
         title={headerTitle}
         showBack={screen !== 'home'}
         onBack={handleBackToHome}
-        fontSize={fontSize}
-        onChangeFontSize={setFontSize}
       />
 
       {screen === 'home' && (

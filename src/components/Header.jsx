@@ -1,13 +1,7 @@
 import React from 'react';
 import { ChevronLeft, BookOpen } from 'lucide-react';
 
-const FONT_OPTIONS = [
-  { id: 'normal', label: '보통' },
-  { id: 'large', label: '크게' },
-  { id: 'xlarge', label: '아주 크게' },
-];
-
-export default function Header({ title, showBack, onBack, fontSize, onChangeFontSize }) {
+export default function Header({ title, showBack, onBack }) {
   return (
     <header className="sticky top-0 z-30 bg-white/95 backdrop-blur border-b border-slate-200 shadow-xs">
       <div className="max-w-2xl mx-auto px-3 sm:px-4 h-14 flex items-center justify-between gap-2">
@@ -37,32 +31,6 @@ export default function Header({ title, showBack, onBack, fontSize, onChangeFont
               {title}
             </span>
           )}
-        </div>
-
-        {/* 장년부 친화적 상시 글자 크기 조절 */}
-        <div
-          className="inline-flex items-center bg-slate-100 p-0.5 rounded-xl border border-slate-200 shrink-0"
-          role="group"
-          aria-label="글자 크기 조절"
-        >
-          {FONT_OPTIONS.map((opt) => {
-            const active = fontSize === opt.id;
-            return (
-              <button
-                key={opt.id}
-                type="button"
-                onClick={() => onChangeFontSize(opt.id)}
-                className={`px-2 sm:px-2.5 py-1.5 rounded-lg font-bold transition-colors leading-none ${
-                  active
-                    ? 'bg-blue-700 text-white shadow-xs'
-                    : 'text-slate-600 hover:text-slate-900'
-                }`}
-                style={{ fontSize: '12px' }}
-              >
-                {opt.label}
-              </button>
-            );
-          })}
         </div>
       </div>
     </header>

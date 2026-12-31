@@ -4,7 +4,6 @@ const KEYS = {
   BOOKMARK_IDS: 'bible_exam_bookmark_ids_v1',
   SOLVED_IDS: 'bible_exam_solved_ids_v1',
   EXAM_HISTORY: 'bible_exam_history_v1',
-  FONT_SIZE: 'bible_exam_font_size_v1',
 };
 
 function safeRead(key, fallback) {
@@ -60,22 +59,4 @@ export function loadExamHistory() {
 export function saveExamHistory(history) {
   // 최근 20회 기록만 유지
   safeWrite(KEYS.EXAM_HISTORY, history.slice(0, 20));
-}
-
-export function loadFontSize() {
-  try {
-    const v = window.localStorage.getItem(KEYS.FONT_SIZE);
-    if (v === 'normal' || v === 'large' || v === 'xlarge') return v;
-  } catch {
-    // ignore
-  }
-  return 'normal';
-}
-
-export function saveFontSize(size) {
-  try {
-    window.localStorage.setItem(KEYS.FONT_SIZE, size);
-  } catch {
-    // ignore
-  }
 }
